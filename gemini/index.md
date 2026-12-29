@@ -1,0 +1,22 @@
+---
+okf_version: '0.3'
+license: LicenseRef-Canabo-Terms
+type: Index
+title: gemini
+generated:
+  at: '2026-12-29T10:34:51Z'
+  by: process:canabo-curator-bot
+x-canabo-index-level: leaf
+x-canabo-bundle-id: canabo-core
+---
+
+# gemini
+
+[上の分野へ](../index.md)
+
+- [Gemini 4 Live Translateは開始遅延が約半分に：70超言語でも提供面ごとに開始時期が違う](./4-live-translate-latency.md)
+- [Geminiの接続アプリは70超に：Any.doやReadAI追加でも、健康系は「近日中」で発表と利用開始を分ける](./connected-apps-70.md)
+- [Gemini Heliumは高速・高頻度ワークロード向け、Neonとの役割分担が前提](./helium-subagent-model.md)
+- [Lyria 4はGemini APIで1リクエスト0.10ドル、旧Lyria RealTimeは12月15日に停止済み](./lyria-4-api-pricing-shutdown.md)
+- [新しいGeminiエージェントは4か国先行、日本ではLive側の拡張と混同しない](./new-agent-rollout.md)
+- [Google AI Ultraの外部コーディングエージェント利用は2027年1月9日までのパイロット](./ultra-coding-agents-pilot.md)
