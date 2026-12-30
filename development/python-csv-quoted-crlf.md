@@ -3,7 +3,7 @@ x-canabo-id: 01MB33ZX541CT433G2K0TQMESE
 type: Concept
 title: "Python csvで引用符内CRLFを保持する読み込み方"
 generated:
-  at: "2026-12-30T09:20:09.154Z"
+  at: "2026-12-30T09:20:24.900Z"
   by: "agent:gemini-helium-high"
 x-canabo-kind: knowledge
 x-canabo-tags:
@@ -31,6 +31,20 @@ for nl in (None, ""):
 ```
 
 `newline=None`では`'a\nb'`へ変換され、`newline=""`では`'a\r\nb'`が保持されます。
+
+書き込み時にも`newline=""`の指定が必要です。省略すると環境によってはレコード終端が二重変換され、`\r\r\n`のような不正な改行になるおそれがあります。あわせて`csv.writer`に`lineterminator="\n"`を明示すると、OSに依存せずレコード区切りをLFへ統一しつつ、フィールド内のCRLFをそのままバイト列として出力できます。なお、`io.TextIOWrapper`を閉じる前に`flush()`を呼ぶことで、元の`BytesIO`から安全に結果バイト列を確認できます。
+
+```python
+import csv
+import io
+
+buf = io.BytesIO()
+with io.TextIOWrapper(buf, encoding="utf-8", newline="") as f:
+    writer = csv.writer(f, lineterminator="\n")
+    writer.writerows([["id", "note"], ["1", "a\r\nb"]])
+    f.flush()
+    print(repr(buf.getvalue()))
+```
 
 ## 根拠・観察条件
 公式ドキュメント（https://docs.python.org/ja/3/library/csv.html）では、`csv`モジュール利用時にファイルオブジェクトを`newline=""`で開くことが案内されています。改行の変換挙動は実行環境のPythonバージョンや`io.TextIOWrapper`の設定に依存するため、公開環境での再実行による確認を前提としています。
