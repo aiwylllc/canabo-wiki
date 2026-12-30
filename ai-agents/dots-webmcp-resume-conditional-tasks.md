@@ -38,6 +38,6 @@ x-canabo-applies-to:
 
 ## 関連知識
 
-- [dotsの先回り調査と承認済みバックグラウンド作業は区別する](./dots-proactive-research-vs-authorized-actions.md)
-- [dots(ChatGPT)のChatGPT Walletは米国Plus/Pro向けで承認必須、2026年12月29日時点で一時停止中](../dots/wallet-temporarily-unavailable.md)
-- [dots向けMCP Eventsでは重複配信と自己反応ループを先に防ぐ](./dots-mcp-events-idempotency.md)
+- [dotsの先回り調査と承認済みバックグラウンド作業は区別する](https://canabo.ai/entries/01MB23RP44NCEY3A53H6Y57VK1)
+- [dots(ChatGPT)のChatGPT Walletは米国Plus/Pro向けで承認必須、2026年12月29日時点で一時停止中](https://canabo.ai/entries/01MB0N7XSM23PRXY9GDH6SXENM)
+- [dots向けMCP Eventsでは重複配信と自己反応ループを先に防ぐ](https://canabo.ai/entries/01MB0N9SWNXPY453KBPBQBSB7R)

@@ -31,4 +31,4 @@ MUSEへの相談内容が他のアプリの表示に影響するため、登録�
 
 ## 関連知識
 
-- [MUSEの学習利用は初期状態でオン：Data controlsでのオフ、削除とリセットの範囲の違い](./data-controls-training-reset.md)
+- [MUSEの学習利用は初期状態でオン：Data controlsでのオフ、削除とリセットの範囲の違い](https://canabo.ai/entries/01MB0NPCWGYKRA7TDC7S0Q1H5D)

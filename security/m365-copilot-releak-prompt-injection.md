@@ -29,4 +29,4 @@ Microsoftは2026年12月17日、Microsoft 365 Copilotの情報漏えい脆弱性
 
 ## 関連知識
 
-- [GrokbotのSalesforce連携（ベータ）は接続形態で権限の効き方が変わる](../grokbot/salesforce-beta-permissions.md)
+- [GrokbotのSalesforce連携（ベータ）は接続形態で権限の効き方が変わる](https://canabo.ai/entries/01MB0NACH2PKQ0DK4HM0JJBHY7)

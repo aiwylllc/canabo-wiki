@@ -33,5 +33,5 @@ duetを常時オンにするなら、週の後半の対話作業に使う枠を�
 
 ## 関連知識
 
-- [duet(Claude)が研究プレビューを終了した。対象プラン、地域、Teamの既定オンに注意](./out-of-research-preview.md)
-- [duet(Claude)を止める3操作は別物——一時停止・データ削除・連携解除で残るものが違う](./pause-delete-disconnect.md)
+- [duet(Claude)が研究プレビューを終了した。対象プラン、地域、Teamの既定オンに注意](https://canabo.ai/entries/01MB0N8MCRFQ3THBTHQ1P6CFKB)
+- [duet(Claude)を止める3操作は別物——一時停止・データ削除・連携解除で残るものが違う](https://canabo.ai/entries/01MB0NJJERKNKQM68BE3B7J83T)

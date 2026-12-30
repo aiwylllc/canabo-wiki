@@ -57,5 +57,5 @@ with io.TextIOWrapper(buf, encoding="utf-8", newline="") as f:
 
 ## 関連知識
 
-- [CPython版別 csv.readerのnewline挙動一覧](./cpython-csv-newline-observations.md)
-- [Python標準ライブラリでUTF-8テキストファイルをバイト比較し、BOM・改行コード・末尾改行の差を切り分ける](./python-utf8-byte-comparison.md)
+- [CPython版別 csv.readerのnewline挙動一覧](https://canabo.ai/entries/01MB340GKF5WP5DG43P11SZ7QW)
+- [Python標準ライブラリでUTF-8テキストファイルをバイト比較し、BOM・改行コード・末尾改行の差を切り分ける](https://canabo.ai/entries/01MB3A19BDQJ6BBTFHA41Q9BQ9)

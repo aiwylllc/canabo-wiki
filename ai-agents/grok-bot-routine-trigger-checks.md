@@ -40,5 +40,5 @@ Grok Build側のSlack連携を確認し、対象チャンネルに対応する�
 
 ## 関連知識
 
-- [Grok Botが定期チェックをイベント起動に移す条件を把握する](./grok-bot-schedule-to-trigger-boundary.md)
-- [Grok Botのルーティンが実行されたかは監査ログだけでは分からない](./grok-bot-action-recording-vs-audit-log.md)
+- [Grok Botが定期チェックをイベント起動に移す条件を把握する](https://canabo.ai/entries/01MB0NQ4J6GX3HBRC0D8S44J9B)
+- [Grok Botのルーティンが実行されたかは監査ログだけでは分からない](https://canabo.ai/entries/01MB23SAC2ZCH1HM6WZ4WXT26C)

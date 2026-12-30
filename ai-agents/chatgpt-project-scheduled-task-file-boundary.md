@@ -36,4 +36,4 @@ OpenAIのScheduled tasksヘルプに記載されたプロジェクト内タス�
 
 ## 関連知識
 
-- [ChatGPTの定期タスク共有リンクは実行履歴や接続サービスを共有しない](./chatgpt-shared-scheduled-task-context.md)
+- [ChatGPTの定期タスク共有リンクは実行履歴や接続サービスを共有しない](https://canabo.ai/entries/01MB0NNW8KX5ZWWVZN9DPMH01R)

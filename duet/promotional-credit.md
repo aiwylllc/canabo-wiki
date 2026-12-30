@@ -29,4 +29,4 @@ duet(Claude)（公式名Claude Duet）のプロモーションクレジットは
 
 ## 関連知識
 
-- [duet(Claude)の研究プレビュー終了と対象プラン](./out-of-research-preview.md)
+- [duet(Claude)の研究プレビュー終了と対象プラン](https://canabo.ai/entries/01MB0N8MCRFQ3THBTHQ1P6CFKB)

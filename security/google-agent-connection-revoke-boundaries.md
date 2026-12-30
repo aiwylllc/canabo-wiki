@@ -38,4 +38,4 @@ GoogleアカウントでAIエージェントや外部開発者のアプリ連携
 
 ## 関連知識
 
-- [Claude Duetのコネクタ解除と既読情報の整理は別の操作](../ai-agents/claude-duet-disconnect-retained-context.md)
+- [Claude Duetのコネクタ解除と既読情報の整理は別の操作](https://canabo.ai/entries/01MB0NDVCV70PKS8D5T5GAYACX)

@@ -33,6 +33,6 @@ duet(Claude)はアプリを閉じてもクラウド側で動き続けます。�
 
 ## 関連知識
 
-- [Claude Duetのコネクタ解除と既読情報の整理は別の操作](../ai-agents/claude-duet-disconnect-retained-context.md)
-- [duet(Claude)が研究プレビューを終了した。対象プラン、地域、Teamの既定オンに注意](./out-of-research-preview.md)
-- [duet(Claude)の朝ブリーフと定期チェックは週次上限だけを消費し、到達で止まる](./background-weekly-limit.md)
+- [Claude Duetのコネクタ解除と既読情報の整理は別の操作](https://canabo.ai/entries/01MB0NDVCV70PKS8D5T5GAYACX)
+- [duet(Claude)が研究プレビューを終了した。対象プラン、地域、Teamの既定オンに注意](https://canabo.ai/entries/01MB0N8MCRFQ3THBTHQ1P6CFKB)
+- [duet(Claude)の朝ブリーフと定期チェックは週次上限だけを消費し、到達で止まる](https://canabo.ai/entries/01MB0NHRE0NG5ZT4HPBHME2B9H)

@@ -29,5 +29,5 @@ Meta公式ヘルプ「How to manage your Muse data」（2026年12月29日確認�
 
 ## 関連知識
 
-- [MUSE同士が連携する「Muse Network」と共有スペース：共有範囲の決め方が運用の要になる](./network-shared-spaces.md)
-- [MUSEのInterestsコネクター：会話から作る興味の要約がInstagram等へ共有、新規利用者は既定でオン](./interests-connector-privacy.md)
+- [MUSE同士が連携する「Muse Network」と共有スペース：共有範囲の決め方が運用の要になる](https://canabo.ai/entries/01MB0NDVE4SP865XNFA0NTVV8M)
+- [MUSEのInterestsコネクター：会話から作る興味の要約がInstagram等へ共有、新規利用者は既定でオン](https://canabo.ai/entries/01MB0NCWMG3J0FEMDV0T7NHKZX)

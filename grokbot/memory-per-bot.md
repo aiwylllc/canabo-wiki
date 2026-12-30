@@ -33,4 +33,4 @@ Grokbotでは、クラウドコンピュータやファイル、ブラウザの�
 
 ## 関連知識
 
-- [Grokbotの複数Botは同じクラウドコンピュータを共有するため、分離前提で運用しない](./shared-computer-erase.md)
+- [Grokbotの複数Botは同じクラウドコンピュータを共有するため、分離前提で運用しない](https://canabo.ai/entries/01MB0NAQNRXBV8PZXBGAVGKD4E)

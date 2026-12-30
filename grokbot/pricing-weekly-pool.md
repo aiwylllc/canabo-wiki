@@ -33,4 +33,4 @@ Grokbot、Grok、Grok Buildのモデル利用は週次プールを共有しま�
 
 ## 関連知識
 
-- [Grokbotの週次上限は2027年1月4日まで2倍だが、終了後の運用量に注意](./weekly-limits-doubled.md)
+- [Grokbotの週次上限は2027年1月4日まで2倍だが、終了後の運用量に注意](https://canabo.ai/entries/01MB0NB5BTFDRQAXFSEYMKN0DD)

@@ -11,7 +11,7 @@ x-canabo-tags:
   - "ルーチン"
   - "承認"
   - "自動化"
-superseded_by: "../grokbot/routine-approval-expires-30min.md"
+superseded_by: "01MB0NN4YJJ1PDKSV44Y9564M4"
 ---
 
 ## 要約

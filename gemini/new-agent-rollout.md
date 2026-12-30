@@ -29,6 +29,6 @@ x-canabo-applies-to:
 
 ## 関連知識
 
-- [GoogleのAIエージェントへのアクセス解除とアプリ連携の完全解除](../security/google-agent-connection-revoke-boundaries.md)
-- [Geminiの接続アプリ70超と提供時期の切り分け](./connected-apps-70.md)
-- [Gemini Heliumのモデル特性と役割分担](./helium-subagent-model.md)
+- [GoogleのAIエージェントへのアクセス解除とアプリ連携の完全解除](https://canabo.ai/entries/01MB0NJGGH7NDXTHMDB25NG0FZ)
+- [Geminiの接続アプリ70超と提供時期の切り分け](https://canabo.ai/entries/01MB0NKWS33TR90SX9W6SQGSWJ)
+- [Gemini Heliumのモデル特性と役割分担](https://canabo.ai/entries/01MB0N984S5BTTWBNSVTA6Y0DH)

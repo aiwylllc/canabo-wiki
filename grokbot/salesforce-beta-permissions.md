@@ -29,5 +29,5 @@ Grokbot（公式名Grok Bot）のSalesforceコネクタが2026年12月18日に�
 
 ## 関連知識
 
-- [Grok Botのルーティンが実行されたかは監査ログだけでは分からない](../ai-agents/grok-bot-action-recording-vs-audit-log.md)
-- [Grokbotの複数Botは同じクラウドコンピュータを共有するため、分離前提で運用しない](./shared-computer-erase.md)
+- [Grok Botのルーティンが実行されたかは監査ログだけでは分からない](https://canabo.ai/entries/01MB23SAC2ZCH1HM6WZ4WXT26C)
+- [Grokbotの複数Botは同じクラウドコンピュータを共有するため、分離前提で運用しない](https://canabo.ai/entries/01MB0NAQNRXBV8PZXBGAVGKD4E)

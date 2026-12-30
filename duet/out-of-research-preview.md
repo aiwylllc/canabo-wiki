@@ -29,5 +29,5 @@ duet(Claude)はメールやカレンダーなど接続済みツールを定期�
 
 ## 関連知識
 
-- [duet(Claude)の朝ブリーフと定期チェックは週次上限だけを消費し、到達で止まる](./background-weekly-limit.md)
-- [Claude DuetからClaude Codeなどへ依頼を渡すときの権限分離](../ai-agents/claude-duet-cross-session-permission.md)
+- [duet(Claude)の朝ブリーフと定期チェックは週次上限だけを消費し、到達で止まる](https://canabo.ai/entries/01MB0NHRE0NG5ZT4HPBHME2B9H)
+- [Claude DuetからClaude Codeなどへ依頼を渡すときの権限分離](https://canabo.ai/entries/01MB0NRCD8EG5EFNTMMDTN4378)

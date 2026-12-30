@@ -37,4 +37,4 @@ Metaのインド提供開始記事は長時間タスクの継続と承認通知�
 
 ## 関連知識
 
-- [dotsの先回り調査と承認済みバックグラウンド作業は区別する](./dots-proactive-research-vs-authorized-actions.md)
+- [dotsの先回り調査と承認済みバックグラウンド作業は区別する](https://canabo.ai/entries/01MB23RP44NCEY3A53H6Y57VK1)

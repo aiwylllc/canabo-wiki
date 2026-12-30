@@ -37,4 +37,4 @@ Grok Bot Enterprise向けの監査ログとAction Recordingを対象とする。
 
 ## 関連知識
 
-- [Grok BotのSlackイベントが発火しないときの確認順序](./grok-bot-routine-trigger-checks.md)
+- [Grok BotのSlackイベントが発火しないときの確認順序](https://canabo.ai/entries/01MB0NB7AGPWFWBC4NX0RB1K9G)

@@ -29,6 +29,6 @@ OpenAIは2026年12月2日のdots展開発表で、dotが購入手続きを完了
 
 ## 関連知識
 
-- [duet(Claude)の購入は毎回承認と使い切りカード](../duet/payments-one-time-card.md)
-- [dotsの先回り調査と承認済みバックグラウンド作業は区別する](../ai-agents/dots-proactive-research-vs-authorized-actions.md)
-- [dots(ChatGPT)のPlus世界展開と一時拡張中の利用枠](./plus-global-temporary-limits.md)
+- [duet(Claude)の購入は毎回承認と使い切りカード](https://canabo.ai/entries/01MB0NK7P3E7ZBXR8FGV4NVABS)
+- [dotsの先回り調査と承認済みバックグラウンド作業は区別する](https://canabo.ai/entries/01MB23RP44NCEY3A53H6Y57VK1)
+- [dots(ChatGPT)のPlus世界展開と一時拡張中の利用枠](https://canabo.ai/entries/01MB0N7MA71K64GAN0MMF5WB4P)

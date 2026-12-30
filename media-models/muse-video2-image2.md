@@ -29,4 +29,4 @@ Metaは2026年12月16日に動画モデルMuse Video 2と画像モデルMuse Ima
 
 ## 関連知識
 
-- [Kling 4.5 Previewは45秒生成と480p Draft Mode：料金は公式発表に記載がなく要確認](./kling-4-5-preview-draft-mode.md)
+- [Kling 4.5 Previewは45秒生成と480p Draft Mode：料金は公式発表に記載がなく要確認](https://canabo.ai/entries/01MB0NNRM828BDC9VR2AP0VJZ8)

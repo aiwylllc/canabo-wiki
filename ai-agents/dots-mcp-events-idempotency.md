@@ -41,4 +41,4 @@ OpenAIのMCP Eventsに対応したプラグインと、利用可能なChatGPTの
 
 ## 関連知識
 
-- [WebMCPでdotが翌日に再訪するとき、利用者の条件と最新状態を分ける](./dots-webmcp-resume-conditional-tasks.md)
+- [WebMCPでdotが翌日に再訪するとき、利用者の条件と最新状態を分ける](https://canabo.ai/entries/01MB0NAF3J1KGX6HTVE4HD6NHS)

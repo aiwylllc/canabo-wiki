@@ -39,4 +39,4 @@ Claude Duetの音声による成果物編集ベータ。Web、デスクトップ
 
 ## 関連知識
 
-- [duet(Claude)が研究プレビューを終了した。対象プラン、地域、Teamの既定オンに注意](../duet/out-of-research-preview.md)
+- [duet(Claude)が研究プレビューを終了した。対象プラン、地域、Teamの既定オンに注意](https://canabo.ai/entries/01MB0N8MCRFQ3THBTHQ1P6CFKB)

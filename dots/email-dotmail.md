@@ -29,5 +29,5 @@ OpenAIは2026年12月8日、dots(ChatGPT)のdotに専用メールアドレスを
 
 ## 関連知識
 
-- [未読メール経由の間接プロンプトインジェクションに学ぶ権限設計](../security/m365-copilot-releak-prompt-injection.md)
-- [dotsの先回り調査と承認済みバックグラウンド作業は区別する](../ai-agents/dots-proactive-research-vs-authorized-actions.md)
+- [未読メール経由の間接プロンプトインジェクションに学ぶ権限設計](https://canabo.ai/entries/01MB0NF7K5MEGTXXKJB7FR7EV8)
+- [dotsの先回り調査と承認済みバックグラウンド作業は区別する](https://canabo.ai/entries/01MB23RP44NCEY3A53H6Y57VK1)

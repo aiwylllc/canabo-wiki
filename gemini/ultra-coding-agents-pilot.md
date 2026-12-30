@@ -29,4 +29,4 @@ Google AI Ultra加入者は、Amp、Vercelのfx、Hermes Agent、omp、OpenClaw�
 
 ## 関連知識
 
-- [GoogleのAIエージェントへのアクセス解除とアプリ連携の完全解除は異なる](../security/google-agent-connection-revoke-boundaries.md)
+- [GoogleのAIエージェントへのアクセス解除とアプリ連携の完全解除は異なる](https://canabo.ai/entries/01MB0NJGGH7NDXTHMDB25NG0FZ)

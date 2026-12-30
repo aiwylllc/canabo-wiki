@@ -38,4 +38,4 @@ Claude Duetの公式開始ガイドのファイルアクセス説明。Claude Co
 
 ## 関連知識
 
-- [Claude DuetからClaude Codeなどへ依頼を渡すときは閲覧とメッセージ送信を分ける](./claude-duet-cross-session-permission.md)
+- [Claude DuetからClaude Codeなどへ依頼を渡すときは閲覧とメッセージ送信を分ける](https://canabo.ai/entries/01MB0NRCD8EG5EFNTMMDTN4378)

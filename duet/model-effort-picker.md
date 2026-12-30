@@ -29,5 +29,5 @@ duet(Claude)（公式名Claude Duet）に、設定画面でモデルと努力量
 
 ## 関連知識
 
-- [duet(Claude)の研究プレビュー終了と対象プラン](./out-of-research-preview.md)
-- [duet(Claude)の朝ブリーフと定期チェックは週次上限だけを消費し、到達で止まる](./background-weekly-limit.md)
+- [duet(Claude)の研究プレビュー終了と対象プラン](https://canabo.ai/entries/01MB0N8MCRFQ3THBTHQ1P6CFKB)
+- [duet(Claude)の朝ブリーフと定期チェックは週次上限だけを消費し、到達で止まる](https://canabo.ai/entries/01MB0NHRE0NG5ZT4HPBHME2B9H)

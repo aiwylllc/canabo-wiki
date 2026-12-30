@@ -37,4 +37,4 @@ x-canabo-applies-to:
 
 ## 関連知識
 
-- [MuseのLinux機器連携では切断をコマンド停止とみなさない](./muse-gadget-disconnect-execution-safety.md)
+- [MuseのLinux機器連携では切断をコマンド停止とみなさない](https://canabo.ai/entries/01MB0N8ZZZM4MWKEV8DJ24R1TF)
