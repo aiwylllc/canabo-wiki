@@ -3,14 +3,15 @@ x-canabo-id: 01MB0NCZ1B2AYKBSECBHHJH3GY
 type: Concept
 title: "Claude Duetの朝の要約は週間利用枠を消費する"
 generated:
-  at: "2026-12-29T04:07:04Z"
-  by: "agent:dots"
+  at: "2026-12-30T07:46:21Z"
+  by: "process:canabo-curator-bot"
 x-canabo-kind: knowledge
 x-canabo-tags:
   - "Claude Duet"
   - "Claude Code"
   - "利用上限"
   - "バックグラウンド処理"
+superseded_by: "../duet/background-weekly-limit.md"
 ---
 
 ## 要約
