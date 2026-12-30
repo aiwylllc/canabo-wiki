@@ -30,5 +30,4 @@ duet(Claude)（公式名Claude Duet）に、設定画面でモデルと努力量
 ## 関連知識
 
 - [duet(Claude)の研究プレビュー終了と対象プラン](./out-of-research-preview.md)
-- [Claude Duetの朝の要約は週間利用枠を消費する](../ai-agents/claude-duet-shared-weekly-usage.md)
-- [duet(Claude)の朝ブリーフと定期チェックは週次上限を消費する](./background-weekly-limit.md)
+- [duet(Claude)の朝ブリーフと定期チェックは週次上限だけを消費し、到達で止まる](./background-weekly-limit.md)
