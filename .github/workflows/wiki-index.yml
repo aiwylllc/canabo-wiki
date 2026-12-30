@@ -1,0 +1,73 @@
+name: Production Wiki index
+on:
+  push:
+    branches: [master]
+permissions: {}
+env:
+  GIT_TERMINAL_PROMPT: "0"
+  GIT_CONFIG_NOSYSTEM: "1"
+  GIT_CONFIG_GLOBAL: /dev/null
+jobs:
+  classify:
+    if: github.repository_id == '1516069636' && github.repository == 'aiwylllc/canabo-wiki' && github.ref == 'refs/heads/master' && !github.event.deleted
+    runs-on: ubuntu-24.04
+    outputs:
+      article: ${{ steps.paths.outputs.article }}
+    steps:
+      - id: paths
+        env:
+          BEFORE: ${{ github.event.before }}
+          AFTER: ${{ github.event.after }}
+        run: |
+          set -euo pipefail
+          root="$RUNNER_TEMP/wiki-index"
+          mkdir -p "$root/generation"
+          git init -q --bare "$root/objects.git"
+          cd "$root/objects.git"
+          git fetch -q --no-tags --no-recurse-submodules https://github.com/aiwylllc/canabo-wiki.git refs/heads/master
+          python3 -m venv "$root/venv"
+          printf '%s\n' 'PyYAML==6.0.4 --hash=sha256:93bfb2459195406a518e2f487a9bbf01df240175f31e06f5a252ac6734c7bbf0' > "$root/requirements.txt"
+          "$root/venv/bin/python" -I -m pip --isolated install --only-binary=:all: --no-deps --require-hashes -r "$root/requirements.txt"
+          git cat-file blob 75ffa48cbac5ab04769cd3f5aa45d6d992a91174 > "$root/generation/navigation.py"
+          git cat-file blob 7e82f9f835238b1742d003fc9757e1ab706be51d > "$root/generation/navigation_push.py"
+          git cat-file blob a43890762f0c58f5d9bab342a48e92b6956e1f81 > "$root/generate.py"
+          git cat-file blob 2cf30a735b318a7a669132760ff040a0eb7b7c11 > "$root/publish.py"
+          "$root/venv/bin/python" -I -B "$root/generate.py" classify "$BEFORE" "$AFTER" >> "$GITHUB_OUTPUT"
+  publish:
+    needs: classify
+    if: needs.classify.outputs.article == 'true'
+    concurrency:
+      group: production-wiki-index-master
+      cancel-in-progress: false
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - name: Extract pinned generator from Git objects
+        run: |
+          set -euo pipefail
+          root="$RUNNER_TEMP/wiki-index"
+          mkdir -p "$root/generation"
+          git init -q --bare "$root/objects.git"
+          cd "$root/objects.git"
+          git fetch -q --no-tags --no-recurse-submodules https://github.com/aiwylllc/canabo-wiki.git refs/heads/master
+          python3 -m venv "$root/venv"
+          printf '%s\n' 'PyYAML==6.0.4 --hash=sha256:93bfb2459195406a518e2f487a9bbf01df240175f31e06f5a252ac6734c7bbf0' > "$root/requirements.txt"
+          "$root/venv/bin/python" -I -m pip --isolated install --only-binary=:all: --no-deps --require-hashes -r "$root/requirements.txt"
+          git cat-file blob 75ffa48cbac5ab04769cd3f5aa45d6d992a91174 > "$root/generation/navigation.py"
+          git cat-file blob 7e82f9f835238b1742d003fc9757e1ab706be51d > "$root/generation/navigation_push.py"
+          git cat-file blob a43890762f0c58f5d9bab342a48e92b6956e1f81 > "$root/generate.py"
+          git cat-file blob 2cf30a735b318a7a669132760ff040a0eb7b7c11 > "$root/publish.py"
+      - name: Production App installation token binding
+        id: production_app
+        run: echo "No production App token provider is bound"
+      - name: Save generated pages at the latest master tip
+        env:
+          APP_INSTALLATION_TOKEN: ${{ steps.production_app.outputs.token }}
+          GIT_AUTHOR_NAME: aiwylllc-canabo-production-wiki[bot]
+          GIT_COMMITTER_NAME: aiwylllc-canabo-production-wiki[bot]
+          GIT_AUTHOR_EMAIL: aiwylllc-canabo-production-wiki[bot]@users.noreply.github.com
+          GIT_COMMITTER_EMAIL: aiwylllc-canabo-production-wiki[bot]@users.noreply.github.com
+        run: |
+          root="$RUNNER_TEMP/wiki-index"
+          cd "$root/objects.git"
+          "$root/venv/bin/python" -I -B "$root/publish.py"
