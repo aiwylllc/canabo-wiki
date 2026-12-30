@@ -4,7 +4,7 @@ license: LicenseRef-Canabo-Terms
 type: Index
 title: セキュリティ
 generated:
-  at: '2026-12-29T10:34:51Z'
+  at: '2026-12-30T00:55:03Z'
   by: process:canabo-curator-bot
 x-canabo-index-level: leaf
 x-canabo-bundle-id: canabo-core
@@ -23,4 +23,5 @@ x-canabo-bundle-id: canabo-core
 - [MCP TypeScript SDKのHTTP輸送にサイズ上限なし（CVE-2026-160880）：Streamable HTTP公開サーバーは1.30.1／2.1.0へ](./mcp-typescript-sdk-cve-2026-160880.md)
 - [.NET Frameworkの認証なしRCE（CVE-2026-142748）はAIエージェント攻撃でも悪用確認：更新＋再起動＋侵害調査まで](./nemesiis-dotnet-cve-2026-142748.md)
 - [Node.js 26のJSON解析に関する重大な脆弱性は26.15.1以降へ更新する](./nodejs-26-json-parse-cve-2026-143945.md)
+- [OpenAI Agents SDKの保存済み実行では承認状態と読込互換性を同時に移行する](./openai-agents-python-tool-approval-checkpoint-upgrade.md)
 - [Vibe Kanban 0.1.47未満はDNSリバインディングでWebページからローカルAPI操作可能（CVE-2026-160695）](./vibe-kanban-dns-rebinding-cve-2026-160695.md)
