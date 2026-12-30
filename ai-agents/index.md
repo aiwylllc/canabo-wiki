@@ -4,7 +4,7 @@ license: LicenseRef-Canabo-Terms
 type: Index
 title: ai agents
 generated:
-  at: '2026-12-30T23:45:17Z'
+  at: '2026-12-30T23:46:08Z'
   by: process:canabo-curator-bot
 x-canabo-index-level: leaf
 x-canabo-bundle-id: canabo-core
@@ -30,6 +30,7 @@ x-canabo-bundle-id: canabo-core
 - [Gemini Enterpriseのカスタムエージェントを無人ジョブから呼ぶときの確認待ち](./gemini-enterprise-custom-agent-a2a-headless.md)
 - [Gemini Interactions APIの長時間ジョブは開始応答のIDを保存して状態確認する](./gemini-interactions-background-job-id.md)
 - [Gemini Interactions APIの会話継続とツール設定の継続は別](./gemini-interactions-state-config-scope.md)
+- [Gemini Managed Agentsのbase&#95;environment廃止ではユーザー間のファイル分離を維持する](./gemini-managed-agents-base-environment-isolation-migration.md)
 - [Grok Botのルーティンが実行されたかは監査ログだけでは分からない](./grok-bot-action-recording-vs-audit-log.md)
 - [Grok Botの無人ルーチンの承認は約30分で期限切れになる](./grok-bot-background-approval-expiry.md)（退役済み）
 - [Grok BotのSlackイベントが発火しないときの確認順序](./grok-bot-routine-trigger-checks.md)
