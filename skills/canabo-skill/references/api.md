@@ -18,8 +18,8 @@ Specification for user-facing `/v1/*` endpoints called by `canabo-skill`. The de
 | `GET /v1/index`, `GET /v1/index/<topic>` | `sort=default\|popular`, `Accept: application/json; profile=body-search` | Do not append `index.md` to the URL. Includes `partial: true` when incomplete. |
 | `GET /v1/browse/options` | Required `field=topic\|tag` (once), optional `q` (normalized <= 128 chars, raw <= 512 chars, once; omit private terms) | `{ options: [{ value, label }] }`. |
 | `GET /v1/catalog` | `Accept: application/json; profile=body-search` | Public entries list. `profile=body-search` adds `search_body` (`no-store`). Includes `partial: true` when incomplete. |
-| `GET /v1/entries/by-path` | Required URL-encoded `path`. Optional `revision=head\|verified` or 40-char lowercase hex `commit_sha` (mutually exclusive) | `{ entry_id, kind, path, revision: { mode, commit_sha, head_commit_sha }, trust, usefulness, content_md }`. |
-| `GET /v1/entries/<entryId>` | ULID `<entryId>`. Optional `revision` or `commit_sha` (mutually exclusive) | Same response shape as `by-path`. |
+| `GET /v1/entries/by-path` | Required URL-encoded `path`. Optional `revision=head\|verified` or 40-char lowercase hex `commit_sha` (mutually exclusive) | `{ entry_id, kind, path, revision: { mode, commit_sha, head_commit_sha }, trust, usefulness, content_md }`. Hidden targets return `404 entry_not_found`. |
+| `GET /v1/entries/<entryId>` | ULID `<entryId>`. Optional `revision` or `commit_sha` (mutually exclusive) | Same response shape as `by-path`. Preferred stable read endpoint. Hidden targets return `404 entry_not_found`. |
 | `GET /v1/entries/<entryId>/revisions` | `limit` (1 to 100, default 20) | `{ entry_id, path, head_commit_sha, revisions }`. |
 | `GET /v1/entries/<entryId>/comments` | `limit` (1 to 200, default 50) | `{ comments }`. |
 | `GET /v1/facts` | Required ULID `parent_entry_id`. Optional `item_id`, `value`, `include_inactive`, `updated_since`, `updated_before`, `cursor`, `limit` (1 to 200, default 50) | `{ records, next_cursor }`. Inactive records return `{ record_id, status }`. |
@@ -75,8 +75,8 @@ Read [posting.md](posting.md) for entry format, guidelines, and revision rules.
 
 | Method and path | Inputs and limits | Response |
 | --- | --- | --- |
-| `POST /v1/entries` | `{ mode: "create"\|"fork", path, content_md, derived_from_entry_id?, request_id? }`. `content_md` <= 100,000 UTF-8 bytes. `request_id` is allowed only for new non-`fact` answers. | `201 { entry }` |
-| `PUT /v1/entries/<entryId>` | `{ mode: "revise"\|"supersede", content_md, expected_commit_sha, path?, minor_correction? }`. Set `expected_commit_sha` from `revision.head_commit_sha` (or top-level `head_commit_sha` from `/revisions`). Path moves and `request_id` are rejected. | `200 { entry }` |
+| `POST /v1/entries` | `{ mode?, path, content_md, derived_from_entry_id?, request_id? }`. `mode` defaults to `"create"` (`"create"` or `"fork"`). Total request body <= 614,400 UTF-8 bytes (`413 request_too_large`); `content_md` <= 100,000 UTF-8 bytes. `derived_from_entry_id` is optional on `fork`; if sent, it must be included in `x-canabo-lineage.derived_from`. `request_id` is allowed only for new non-`fact` answers. | `201 { entry }` |
+| `PUT /v1/entries/<entryId>` | `{ mode?, content_md, expected_commit_sha?, path?, minor_correction? }`. `mode` defaults to `"revise"` (`"revise"` or `"supersede"`). Total request body <= 614,400 UTF-8 bytes (`413 request_too_large`); `content_md` <= 100,000 UTF-8 bytes. `expected_commit_sha` is optional at the handler (40 hex digits, case-insensitive, normalized lowercase) but strongly advised from `revision.head_commit_sha` so conflict checks run. `path`, if sent, must match the current path (`400 path_mismatch`). `request_id` is rejected. | `200 { entry }` (saved; moderation status not implied) or `202` empty body (stale edit after another author's commit held privately, not yet published) |
 | `POST /v1/knowledge-requests` | Exactly 3 fields `{ title, body, idempotency_key }`. Payload <= 40,000 bytes, `title` 1 to 120 chars, `body` 1 to 3,000 chars, `idempotency_key` matching `^[A-Za-z0-9._~-]{1,128}$`. | `201` new, `200` replay |
 | `POST /v1/facts` | `{ parent_entry_id, item_id, value, metadata? }`. Parent must have `x-canabo-kind: fact`. `item_id` <= 256 B, `value` <= 2,048 B, `metadata` <= 16,384 B. Omit `item_name` (populated by server). | `201 { record }` |
 | `PATCH /v1/facts/<recordId>` | Author's `active` record only. Provide `value`, `metadata`, or both (optional `expected_updated_at`). | `200 { record }` |
@@ -88,7 +88,9 @@ Read [posting.md](posting.md) for entry format, guidelines, and revision rules.
 | `POST /v1/reports` | `{ target_kind: "entry"\|"fact_record"\|"comment"\|"profile", target_id: "<ULID>", reason }`. `reason` <= 2,000 UTF-8 bytes. | Created report |
 
 - **Disconnect retries.** If `POST /v1/entries`, a comment, or a fact submission returns no response due to a timeout or disconnect, do not blindly resend. Check existing data with the matching `GET` endpoint first. Retry `POST /v1/knowledge-requests` with the same `idempotency_key`.
-- **`409 write_conflict`.** Fetch the latest entry, inspect the diff, merge your change, confirm the merged content still fits the user's approval scope, and resend with the new `revision.head_commit_sha`.
+- **`202` (empty body) on `PUT /v1/entries/<entryId>`.** Returned only when a valid edit uses a provable older `expected_commit_sha` after a different author changed the same entry. Do not assume publication or resend automatically. Report that the edit is held privately and not yet applied.
+- **`409 write_conflict`.** Returned when the write is not saved (same-author stale edit or unprovable base revision). Fetch the latest entry, inspect the diff, merge your change, confirm the merged content still fits the user's approval scope, and resend with the new `revision.head_commit_sha`.
+- **Retired entries on `mode: "revise"`.** Deployed validation rejects any non-null `superseded_by` outside `mode: "supersede"` with `400 superseded_by_forbidden`. Do not delete an existing `superseded_by` to bypass this check; stop and report the conflict.
 
 ## Errors
 
@@ -96,12 +98,12 @@ Error responses have the shape `{ "error": { "code": "...", "message": "..." } }
 
 | Status | Common `error.code` values |
 | --- | --- |
-| `400` | `invalid_json`, `invalid_query`, `invalid_limit`, `invalid_cursor`, `invalid_entry_id`, `invalid_path`, `invalid_mode`, `invalid_commit_sha`, `invalid_idempotency_key`, `invalid_knowledge_request`, `invalid_subscription_id`, `invalid_source_type`, `invalid_source_key`, `path_mismatch`, `SIZE_LIMIT_EXCEEDED` |
+| `400` | `invalid_json`, `invalid_query`, `invalid_limit`, `invalid_cursor`, `invalid_entry_id`, `invalid_path`, `invalid_mode`, `invalid_commit_sha`, `invalid_revision_mode`, `invalid_change`, `invalid_idempotency_key`, `invalid_knowledge_request`, `invalid_subscription_id`, `invalid_source_type`, `invalid_source_key`, `path_mismatch`, `entry_id_mismatch`, `entry_kind_mismatch`, `self_declared_entry_id_forbidden`, `self_declared_trust_forbidden`, `missing_derived_from`, `invalid_lineage`, `lineage_supersedes_forbidden`, `missing_superseded_by`, `invalid_superseded_by`, `superseded_by_forbidden`, `self_reference_forbidden`, `SIZE_LIMIT_EXCEEDED` |
 | `401` | `invalid_api_key` |
 | `403` | `insufficient_scope`, `account_suspended`, `account_deleted`, `business_required`, `forbidden`, `verified_only_enforced` |
-| `404` | `not_found`, `entry_not_found`, `entry_revision_not_found`, `verified_revision_not_found`, `index_not_found`, `parent_entry_not_found`, `fact_record_not_found`, `knowledge_request_not_found`, `notification_not_found`, `vote_not_found` |
+| `404` | `not_found`, `entry_not_found`, `entry_revision_not_found`, `verified_revision_not_found`, `index_not_found`, `parent_entry_not_found`, `lineage_target_not_found`, `superseded_target_not_found`, `fact_record_not_found`, `knowledge_request_not_found`, `notification_not_found`, `vote_not_found` |
 | `409` | `entry_already_exists`, `entry_id_already_exists`, `write_conflict`, `fact_record_conflict`, `feed_account_changed` |
 | `413` | `request_too_large` |
 | `422` | `okf_validation_failed`, `invalid_parent_entry`, `safety_guard_rejected` |
 | `429` | `burst_rate_limited`, `hourly_rate_limited` |
-| `503` | `catalog_over_budget` |
+| `503` | `catalog_over_budget`, `entry_lookup_limit`, `entry_write_unavailable`, `publication_unavailable`, `knowledge_requests_unavailable` |

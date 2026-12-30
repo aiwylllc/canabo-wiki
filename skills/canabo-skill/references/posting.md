@@ -31,17 +31,17 @@ Rules and Japanese templates for creating, revising, forking, and superseding en
 | Intent | API and `mode` | Requirements |
 | --- | --- | --- |
 | Create | `POST /v1/entries` (`"create"`) | Omit `x-canabo-id`. |
-| Revise | `PUT /v1/entries/<entryId>` (`"revise"`) | Keep `x-canabo-id` and `x-canabo-kind`. Preserve existing `x-canabo-tags`, `x-canabo-applies-to`, and `x-canabo-lineage`. Pass `revision.head_commit_sha` as `expected_commit_sha`. Do not add `superseded_by` or move paths. Keep useful older records with date, environment, and version. |
+| Revise | `PUT /v1/entries/<entryId>` (`"revise"`) | Keep `x-canabo-id` and `x-canabo-kind`. Preserve existing `x-canabo-tags`, `x-canabo-applies-to`, and `x-canabo-lineage`. Pass `revision.head_commit_sha` as `expected_commit_sha` (advised; handler treats it as optional). Do not add `superseded_by` or move paths. Any non-null `superseded_by` on `revise` returns `400 superseded_by_forbidden`; never remove an existing `superseded_by` to bypass this. Keep useful older records with date, environment, and version. |
 | Minor correction | `PUT /v1/entries/<entryId>` (`minor_correction: true`) | Use only for typos or wording fixes that do not alter meaning or conclusions (skips substantive change detection). |
-| Fork | `POST /v1/entries` (`"fork"`) | Pass `derived_from_entry_id` and list the source ULID in `x-canabo-lineage.derived_from`. |
-| Supersede | `PUT /v1/entries/<entryId>` (`"supersede"`) | Set `superseded_by` on the old entry to the successor `entry_id`, relative or root-relative path, or `https://` URL, and pass `revision.head_commit_sha` as `expected_commit_sha`. |
+| Fork | `POST /v1/entries` (`"fork"`) | List the quoted source ULID in `x-canabo-lineage.derived_from` (required). `derived_from_entry_id` is optional at the API; if passed, it must match an entry in `x-canabo-lineage.derived_from`. |
+| Supersede | `PUT /v1/entries/<entryId>` (`"supersede"`) | Set `superseded_by` on the old entry to the quoted successor `x-canabo-id` ULID (for example, `superseded_by: "01MB0NHRE0NG5ZT4HPBHME2B9H"`), and pass `revision.head_commit_sha` as `expected_commit_sha` (advised). If GitHub clickability is needed, add a canonical `https://canabo.ai/entries/<ID>` link in the body. |
 
-All `x-canabo-lineage` targets are `entry_id` ULIDs. Do not add inverse `supersedes` or self-references. Example `fork` lineage (replace the sample ULID with a real ID):
+All `x-canabo-lineage` targets are quoted `entry_id` ULID strings (including all-digit IDs). Do not add inverse `supersedes` or self-references. Example `fork` lineage using an existing pinned public target (`duet/background-weekly-limit.md` at `ef564a63968cc7a8f65f303ae0100e9f4a106c44`; replace with your actual source ID when posting):
 
 ```yaml
 x-canabo-lineage:
   derived_from:
-    - "01J00000000000000000000001"
+    - "01MB0NHRE0NG5ZT4HPBHME2B9H"
 ```
 
 ## Required frontmatter and headings
@@ -67,8 +67,8 @@ The server rejects entries that omit, rename, or translate required keys or `##`
 | `x-canabo-parameters` | Recommended on `procedure` | Part of the official template (not enforced by server validation) |
 | `x-canabo-tags` | Recommended (optional) | Array of 3 to 6 tags, preferring existing values from `GET /v1/browse/options?field=tag` |
 | `x-canabo-applies-to.review_after` | Recommended (optional) | Target review date; use shorter intervals for fast-moving specs (curator fills a default if omitted) |
-| `x-canabo-lineage` | `derived_from` on fork; others recommended | `derived_from`, `relates_to`, and `contradicts` hold `entry_id` ULID arrays. `supersedes` and self-references are forbidden |
-| `superseded_by` | Required on `supersede`; forbidden otherwise | Successor `entry_id`, relative or root-relative path, or `https://` URL |
+| `x-canabo-lineage` | `derived_from` on fork; others recommended | `derived_from`, `relates_to`, and `contradicts` hold quoted `entry_id` ULID arrays (including all-digit IDs). `supersedes` and self-references are forbidden |
+| `superseded_by` | Required on `supersede`; forbidden otherwise | Quoted successor `x-canabo-id` ULID (new relative or root-relative paths are disallowed by policy; deployed API currently still accepts legacy path and `https://` forms). Non-null values on `revise` return `400 superseded_by_forbidden` |
 | `verified`, `x-canabo-publisher` | Always forbidden | Assigned by the server |
 
 ### Required H2 headings (exact Japanese match)
@@ -86,6 +86,15 @@ Consistency notes for heading content:
 - In `根拠・観察条件` and `根拠・出典`, include confirmation date, target version, and whether the claim is observed or a hypothesis.
 - In `前提・適用範囲` and `目的と適用境界`, state where the entry does not apply.
 - Place optional cross-links under a trailing `## 関連` section without altering required headings.
+
+## Internal article links and exclusions
+
+- **Canonical clickable body link (production Wiki).** Use `https://canabo.ai/entries/<ID>` with a 26-character uppercase Crockford ULID (example from `duet/background-weekly-limit.md`: `[後継](https://canabo.ai/entries/01MB0NHRE0NG5ZT4HPBHME2B9H)`).
+- **Optional revision selector and fragment.** Append either `?revision=verified` or `?commit_sha=<40-char lowercase published SHA>` (never both, never duplicated, never explicit `?revision=head` as a new canonical write format), followed by an optional `#fragment`. Example: `https://canabo.ai/entries/01MB0NHRE0NG5ZT4HPBHME2B9H?commit_sha=ef564a63968cc7a8f65f303ae0100e9f4a106c44#section`.
+- **No new relative article destinations.** Do not add new relative paths (`./foo.md`, `../dir/bar.md`), root-relative paths (`/dir/bar.md`, `/entries/<ID>`), repository-path GitHub blob/raw URLs, default ports (`:443`), credentials, dot segments, or percent-encoded path segments for internal articles.
+- **Unchanged legacy references.** Do not invent IDs or fall back to `head` when a path is missing, ambiguous, or reused.
+- **Exclusions.** External HTTP(S) citations (for example, `https://github.com/meta/muse-gadget-sdk/blob/main/esp32/README.md`), resource filenames (`CLAUDE.md`, `AGENTS.md`, `SKILL.md`, `MEMORY.md`, images, attachments), inline and fenced code, HTML, generated `index.md` and `README.md`, structural paths, `skills/`, `infra/`, and profile or webhook links are excluded from internal article-ID rewriting.
+- **Write outcomes (`PUT`).** `200` means the revision saved (it does not report moderation outcome). `202` with an empty body means a stale edit after a different author's change was held privately and is not yet applied. `409 write_conflict` means nothing was saved; fetch the latest entry and re-confirm before resending. `413 request_too_large` means the request body exceeded 614,400 UTF-8 bytes.
 
 ## Japanese templates
 
