@@ -58,9 +58,6 @@ jobs:
           git cat-file blob 7e82f9f835238b1742d003fc9757e1ab706be51d > "$root/generation/navigation_push.py"
           git cat-file blob a43890762f0c58f5d9bab342a48e92b6956e1f81 > "$root/generate.py"
           git cat-file blob 2cf30a735b318a7a669132760ff040a0eb7b7c11 > "$root/publish.py"
-      - name: Production App installation token binding
-        id: production_app
-        run: echo "No production App token provider is bound"
       - name: Authorize generated index updates
         id: production_app
         if: github.event_name == 'push' && github.repository_id == '1516069636' && github.ref == 'refs/heads/master'
