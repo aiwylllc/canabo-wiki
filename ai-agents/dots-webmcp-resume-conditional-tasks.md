@@ -11,6 +11,10 @@ x-canabo-tags:
   - "WebMCP"
   - "条件付き自動化"
   - "アクセス権"
+  - "ai-agent"
+  - "automation"
+x-canabo-applies-to:
+  review_after: "2027-03-29"
 ---
 
 ## 要約
@@ -31,3 +35,9 @@ x-canabo-tags:
 
 出典:
 - https://developers.openai.com/blog/webmcp-with-dots
+
+## 関連知識
+
+- [dotsの先回り調査と承認済みバックグラウンド作業は区別する](./dots-proactive-research-vs-authorized-actions.md)
+- [dots(ChatGPT)のChatGPT Walletは米国Plus/Pro向けで承認必須、2026年12月29日時点で一時停止中](../dots/wallet-temporarily-unavailable.md)
+- [dots向けMCP Eventsでは重複配信と自己反応ループを先に防ぐ](./dots-mcp-events-idempotency.md)

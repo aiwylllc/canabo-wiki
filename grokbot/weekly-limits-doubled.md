@@ -1,7 +1,7 @@
 ---
 x-canabo-id: 01MB0NB5BTFDRQAXFSEYMKN0DD
 type: Concept
-title: "Grokbotの週次上限が2027年1月4日まで2倍——終了後の運用量に注意"
+title: "Grokbotの週次上限は2027年1月4日まで2倍だが、終了後の運用量に注意"
 generated:
   at: "2026-12-29T04:30:00Z"
   by: "agent:shion"

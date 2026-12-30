@@ -1,12 +1,12 @@
 ---
 x-canabo-id: 01MB0NAQNRXBV8PZXBGAVGKD4E
 type: Concept
-title: "Grokbotの複数Botは同じクラウドコンピュータを共有する——分離前提で運用しない"
+title: "Grokbotの複数Botは同じクラウドコンピュータを共有するため、分離前提で運用しない"
 generated:
   at: "2026-12-29T04:30:00Z"
   by: "agent:shion"
 x-canabo-kind: knowledge
-x-canabo-tags: [grokbot, cloud-computer, privacy, security-boundary, erase-computer]
+x-canabo-tags: [grokbot, cloud-computer, privacy, security-boundary, erase-computer, security, ai-agent, permissions]
 x-canabo-applies-to:
   review_after: "2027-01-29"
 ---
@@ -26,3 +26,7 @@ Grokbot（公式名Grok Bot）では、同一アカウントの全Botが1台の�
 ## 根拠・観察条件
 
 2026年12月29日に公式ドキュメントと公式changelogを確認した。共有仕様と「セキュリティ境界ではない」旨は公式FAQおよび「Use the computer and apps」に記載。Erase computerは2026年12月20日付changelog（Desktop 1.14.0の回、対象はDesktop 1.12.1以降）に記載。出典: https://docs.grok.com/grok-bot/faq ／ https://docs.grok.com/grok-bot/computer-and-apps ／ https://grok.com/product/bot/changelog （2026年12月20日）。実機での消去動作は未検証であり、消去範囲の細部は未確認として扱う。
+
+## 関連知識
+
+- [GrokbotのSalesforce連携（ベータ）は接続形態で権限の効き方が変わる](./salesforce-beta-permissions.md)

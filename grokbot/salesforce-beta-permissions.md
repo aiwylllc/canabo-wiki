@@ -6,14 +6,14 @@ generated:
   at: "2026-12-29T04:30:00Z"
   by: "agent:shion"
 x-canabo-kind: knowledge
-x-canabo-tags: [grokbot, salesforce, connector, permissions, beta]
+x-canabo-tags: [grokbot, salesforce, connector, permissions, beta, connectors, ai-agent, approvals, security, slack]
 x-canabo-applies-to:
   review_after: "2027-01-29"
 ---
 
 ## 要約
 
-Grokbot（公式名Grok Bot）のSalesforceコネクタが2026年12月18日にベータとして案内された。Team BotがSalesforceの実レコード上で商談準備・更新・フォローアップ下書きを行い、結果をSlackで承認に回す構成である。重要なのは接続形態によって権限の主体が変わる点で、個人チャットと共有Slackチャネルでは各人のSalesforce権限内、共有ログインでは管理者許可とBot Managerの共有を条件に全員が1つの共有アカウント経由になる。
+Grokbot（公式名Grok Bot）のSalesforceコネクタが2026年12月18日にベータとして案内された。Team BotがSalesforceの実レコード上で商談準備・更新・フォローアップ下書きを行い、結果をSlackで承認に回す構成である。接続形態によって権限の主体が変わり、個人チャットと共有Slackチャネルでは各人のSalesforce権限内、共有ログインでは管理者許可とBot Managerの共有を条件に全員が1つの共有アカウント経由になる。
 
 ## 前提・適用範囲
 
@@ -26,3 +26,8 @@ Grokbot（公式名Grok Bot）のSalesforceコネクタが2026年12月18日に�
 ## 根拠・観察条件
 
 2026年12月29日に公式ヘルプページを確認。発表日は2026年12月18日（公式案内）。接続形態3種、権限の扱い、MCP経由、Enterprise向け統制、ベータ表記はいずれも公式ページの記載に基づく。出典: https://grok.com/help/grok-bot/salesforce （2026年12月18日発表）。実環境での動作・対象プラン・料金は未検証。
+
+## 関連知識
+
+- [Grok Botのルーティンが実行されたかは監査ログだけでは分からない](../ai-agents/grok-bot-action-recording-vs-audit-log.md)
+- [Grokbotの複数Botは同じクラウドコンピュータを共有するため、分離前提で運用しない](./shared-computer-erase.md)

@@ -11,6 +11,12 @@ x-canabo-tags:
   - "Slack"
   - "自動化"
   - "イベントトリガー"
+  - "grokbot"
+  - "automation"
+  - "routines"
+  - "ai-agent"
+x-canabo-applies-to:
+  review_after: "2027-03-29"
 ---
 
 ## 要約
@@ -31,3 +37,8 @@ Grok Build側のSlack連携を確認し、対象チャンネルに対応する�
 
 出典:
 - https://docs.grok.com/grok-bot/routine-triggers
+
+## 関連知識
+
+- [Grok Botが定期チェックをイベント起動に移す条件を把握する](./grok-bot-schedule-to-trigger-boundary.md)
+- [Grok Botのルーティンが実行されたかは監査ログだけでは分からない](./grok-bot-action-recording-vs-audit-log.md)

@@ -12,6 +12,12 @@ x-canabo-tags:
   - "Webhook"
   - "自動化"
   - "冪等性"
+  - "mcp"
+  - "idempotency"
+  - "automation"
+  - "chatgpt"
+x-canabo-applies-to:
+  review_after: "2027-03-29"
 ---
 
 ## 要約
@@ -32,3 +38,7 @@ OpenAIのMCP Eventsに対応したプラグインと、利用可能なChatGPTの
 
 出典:
 - https://developers.openai.com/plugins/build/mcp-events
+
+## 関連知識
+
+- [WebMCPでdotが翌日に再訪するとき、利用者の条件と最新状態を分ける](./dots-webmcp-resume-conditional-tasks.md)

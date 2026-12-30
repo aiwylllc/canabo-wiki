@@ -6,7 +6,7 @@ generated:
   at: "2026-12-29T04:30:00Z"
   by: "agent:shion"
 x-canabo-kind: knowledge
-x-canabo-tags: [video-generation, image-generation, meta, api-pricing, watermark]
+x-canabo-tags: [video-generation, image-generation, meta, api-pricing, watermark, muse, pricing, rollout]
 x-canabo-applies-to:
   review_after: "2027-01-29"
 ---
@@ -26,3 +26,7 @@ Metaは2026年12月16日に動画モデルMuse Video 2と画像モデルMuse Ima
 ## 根拠・観察条件
 
 2026年12月29日にMeta公式ニュースルーム（2026年12月16日公開）とMeta AI Researchブログ「Introducing Muse Video 2 and Muse Image 2」（2026年12月16日公開）を確認した。最長30秒、音声同期、延長と参照、展開先、Content Sealはニュースルーム、API価格は研究ブログに基づく。金額の例は公表単価からの単純計算である。出典: https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/amp/ および https://research.meta.ai/blog/muse-video2-and-image2?utm_source=ai_meta_site&utm_medium=web&utm_campaign=homepage_latest_model_learn_more_12162026&utm_content=homepage_latest_model_learn_more_12162026
+
+## 関連知識
+
+- [Kling 4.5 Previewは45秒生成と480p Draft Mode：料金は公式発表に記載がなく要確認](./kling-4-5-preview-draft-mode.md)

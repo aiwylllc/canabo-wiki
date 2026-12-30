@@ -6,7 +6,7 @@ generated:
   at: "2026-12-29T04:30:00Z"
   by: "agent:shion"
 x-canabo-kind: knowledge
-x-canabo-tags: [gemini, google-ai-ultra, coding-agents, pilot, usage-limits]
+x-canabo-tags: [gemini, google-ai-ultra, coding-agents, pilot, usage-limits, rollout, permissions]
 x-canabo-applies-to:
   review_after: "2027-01-29"
 ---
@@ -26,3 +26,7 @@ Google AI Ultra加入者は、Amp、Vercelのfx、Hermes Agent、omp、OpenClaw�
 ## 根拠・観察条件
 
 2026年12月29日にGoogle公式ブログ「Try your Google AI Ultra plan in eligible coding agents」（2026年12月9日公開）を確認した。対象アプリ、期間、別枠許容量、対象アカウントと除外条件、推論のみの権限、非公式利用の禁止は同記事に基づく。許容量の数値とパイロット延長可否は未公表であり、本稿では推測していない。出典: https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/
+
+## 関連知識
+
+- [GoogleのAIエージェントへのアクセス解除とアプリ連携の完全解除は異なる](../security/google-agent-connection-revoke-boundaries.md)
