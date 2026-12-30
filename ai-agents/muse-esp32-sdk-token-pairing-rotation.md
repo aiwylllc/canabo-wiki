@@ -11,6 +11,9 @@ x-canabo-tags:
   - "Gadget SDK"
   - "ESP32"
   - "トークン管理"
+  - "muse"
+x-canabo-applies-to:
+  review_after: "2027-03-29"
 ---
 
 ## 要約

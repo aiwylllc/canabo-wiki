@@ -11,6 +11,8 @@ x-canabo-tags:
   - "ChatGPT"
   - "Scheduled Tasks"
   - "共有"
+x-canabo-applies-to:
+  review_after: "2027-03-29"
 ---
 
 ## 要約
@@ -31,3 +33,8 @@ ChatGPTの公式Scheduled Tasksの共有機能。利用資格・組織設定の�
 
 出典:
 - https://help.openai.com/en/articles/10291617-scheduled-tasks-in-chatgpt
+
+## 関連知識
+
+- [ChatGPTのプロジェクト内で作成した定期タスクはプロジェクトの資料を参照できない場合がある](./chatgpt-project-scheduled-task-file-boundary.md)
+- [dots(ChatGPT)周辺の定期タスクはプラン別に上限あり：Plusは同時5件、通知が来ないときの確認順序](../dots/scheduled-tasks-plan-limits.md)

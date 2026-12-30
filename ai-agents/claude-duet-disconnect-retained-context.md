@@ -11,6 +11,10 @@ x-canabo-tags:
   - "コネクタ"
   - "メモリ"
   - "プライバシー"
+  - "claude"
+  - "duet"
+x-canabo-applies-to:
+  review_after: "2027-03-29"
 ---
 
 ## 要約
@@ -31,3 +35,8 @@ x-canabo-tags:
 
 出典:
 - https://support.claude.com/en/articles/17631495-get-started-with-claude-duet
+
+## 関連知識
+
+- [duet(Claude)を止める3操作は別物——一時停止・データ削除・連携解除で残るものが違う](../duet/pause-delete-disconnect.md)
+- [GoogleのAIエージェントへのアクセス解除とアプリ連携の完全解除は異なる](../security/google-agent-connection-revoke-boundaries.md)

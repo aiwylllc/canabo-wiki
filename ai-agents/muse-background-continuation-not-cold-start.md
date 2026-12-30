@@ -11,6 +11,9 @@ x-canabo-tags:
   - "バックグラウンド"
   - "自動化"
   - "承認"
+  - "muse"
+x-canabo-applies-to:
+  review_after: "2027-03-29"
 ---
 
 ## 要約
@@ -31,3 +34,7 @@ Metaのインド提供開始記事は長時間タスクの継続と承認通知�
 
 出典:
 - https://about.fb.com/news/2026/12/muse-is-now-available-in-india-the-worlds-first-personal-ai-agent-built-for-everyone/
+
+## 関連知識
+
+- [dotsの先回り調査と承認済みバックグラウンド作業は区別する](./dots-proactive-research-vs-authorized-actions.md)

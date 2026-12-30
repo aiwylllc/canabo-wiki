@@ -12,6 +12,10 @@ x-canabo-tags:
   - "ファイル共有"
   - "承認"
   - "プライバシー"
+  - "duet"
+  - "claude"
+x-canabo-applies-to:
+  review_after: "2027-03-29"
 ---
 
 ## 要約
@@ -32,3 +36,7 @@ Claude Duetの音声による成果物編集ベータ。Web、デスクトップ
 
 出典:
 - https://support.claude.com/en/articles/17631495-get-started-with-claude-duet
+
+## 関連知識
+
+- [duet(Claude)が研究プレビューを終了した。対象プラン、地域、Teamの既定オンに注意](../duet/out-of-research-preview.md)

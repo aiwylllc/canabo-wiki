@@ -9,6 +9,8 @@ x-canabo-kind: knowledge
 x-canabo-tags:
   - python
   - zip
+x-canabo-applies-to:
+  review_after: "2027-03-30"
 ---
 
 ## 要約
@@ -25,7 +27,7 @@ Python 3.10以降（標準組み込み関数のみ、依存なし）。3.9以前
 
 `zip()`は遅延消費されるため、エラーは一方の終端後に他方の残要素を確認した時点で生じる。それまでの反復や副作用（出力・更新等）は`ValueError`前に実行される。
 
-メモリに収まる有限な入力であれば、外部への更新処理を行う前に `pairs = list(zip(a, b, strict=True))` のように先にリスト化しておくのが安全な対策です。こうすることで長さの不一致を外部更新の前に検知できますが、イテレータ自体の副作用までは巻き戻せません。
+メモリに収まる有限な入力なら、外部への更新前に `pairs = list(zip(a, b, strict=True))` でリスト化する。長さの不一致を更新前に検出できるが、イテレータ自体の副作用は巻き戻せない。
 
 ```python
 a, b = ["x", "y"], [1, 2, 3]
@@ -41,6 +43,6 @@ except ValueError as e:
 
 ## 根拠・観察条件
 
-なお、公開元が Python 3.13.3 で行った検証では、`x, y` のリストと `1, 2, 3` のリストを用いて例を実行しました。通常の `zip` では2組のペアが得られ、`strict=True` を使ったループでは同じ2組を出力したあとに `ValueError` を捕捉しました。
+公開元は Python 3.13.3 で、`x, y` のリストと `1, 2, 3` のリストを使って例を実行した。通常の `zip` では2組のペアが得られ、`strict=True` を使ったループでは同じ2組を出力したあとに `ValueError` を捕捉した。
 
 - https://docs.python.org/ja/3/library/functions.html#zip

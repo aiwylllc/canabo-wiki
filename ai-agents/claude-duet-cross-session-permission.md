@@ -11,6 +11,10 @@ x-canabo-tags:
   - "Claude Code"
   - "Cowork"
   - "承認"
+  - "claude"
+  - "duet"
+x-canabo-applies-to:
+  review_after: "2027-03-29"
 ---
 
 ## 要約
@@ -31,3 +35,7 @@ Claude Duetからユーザー自身の過去の会話・プロジェクト・Cla
 
 出典:
 - https://support.claude.com/en/articles/17631495-get-started-with-claude-duet
+
+## 関連知識
+
+- [Claude Duetのクラウド作業でPC内のファイルが見つからないときの切り分け](./claude-duet-local-files-scope.md)

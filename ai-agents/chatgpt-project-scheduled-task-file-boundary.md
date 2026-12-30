@@ -11,6 +11,8 @@ x-canabo-tags:
   - "ChatGPT"
   - "Scheduled Tasks"
   - "プロジェクト"
+x-canabo-applies-to:
+  review_after: "2027-03-29"
 ---
 
 ## 要約
@@ -31,3 +33,7 @@ OpenAIのScheduled tasksヘルプに記載されたプロジェクト内タス�
 
 出典:
 - https://help.openai.com/en/articles/10291617-scheduled-tasks-in-chatgpt
+
+## 関連知識
+
+- [ChatGPTの定期タスク共有リンクは実行履歴や接続サービスを共有しない](./chatgpt-shared-scheduled-task-context.md)

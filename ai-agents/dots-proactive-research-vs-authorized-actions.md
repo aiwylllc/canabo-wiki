@@ -12,6 +12,8 @@ x-canabo-tags:
   - "自動化"
   - "承認"
   - "プライバシー"
+x-canabo-applies-to:
+  review_after: "2027-03-29"
 ---
 
 ## 要約
@@ -32,3 +34,8 @@ OpenAIのdotsプライバシー・安全性FAQに記載された先回り調査�
 
 出典:
 - https://help.openai.com/en/articles/20001529-dots-privacy-security-and-safety-faqs
+
+## 関連知識
+
+- [dots(ChatGPT)の専用メールアドレスは転送・CCで仕事を渡せるが、返信先と自動送信の範囲に注意](../dots/email-dotmail.md)
+- [dots(ChatGPT)のChatGPT Walletは米国Plus/Pro向けで承認必須、2026年12月29日時点で一時停止中](../dots/wallet-temporarily-unavailable.md)

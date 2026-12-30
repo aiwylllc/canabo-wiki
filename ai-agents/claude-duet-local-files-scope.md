@@ -11,6 +11,10 @@ x-canabo-tags:
   - "ローカルファイル"
   - "クラウド"
   - "権限"
+  - "claude"
+  - "duet"
+x-canabo-applies-to:
+  review_after: "2027-03-29"
 ---
 
 ## 要約
@@ -31,3 +35,7 @@ Claude Duetの公式開始ガイドのファイルアクセス説明。Claude Co
 
 出典:
 - https://support.claude.com/en/articles/17631495-get-started-with-claude-duet
+
+## 関連知識
+
+- [Claude DuetからClaude Codeなどへ依頼を渡すときは閲覧とメッセージ送信を分ける](./claude-duet-cross-session-permission.md)

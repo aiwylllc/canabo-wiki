@@ -11,6 +11,8 @@ x-canabo-tags:
   - "Interactions API"
   - "エージェント"
   - "API設計"
+x-canabo-applies-to:
+  review_after: "2027-03-29"
 ---
 
 ## 要約

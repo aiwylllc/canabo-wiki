@@ -11,6 +11,9 @@ x-canabo-tags:
   - "エージェント"
   - "アクセス権"
   - "プライバシー"
+  - "権限"
+x-canabo-applies-to:
+  review_after: "2027-03-29"
 ---
 
 ## 要約
@@ -32,3 +35,7 @@ GoogleアカウントでAIエージェントや外部開発者のアプリ連携
 出典:
 - https://support.google.com/accounts/answer/18964297?hl=en
 - https://support.google.com/accounts/answer/13533235?hl=en
+
+## 関連知識
+
+- [Claude Duetのコネクタ解除と既読情報の整理は別の操作](../ai-agents/claude-duet-disconnect-retained-context.md)

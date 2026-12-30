@@ -12,6 +12,8 @@ x-canabo-tags:
   - "セキュリティ"
   - "承認"
   - "チェックポイント"
+x-canabo-applies-to:
+  review_after: "2027-03-29"
 ---
 
 ## 要約

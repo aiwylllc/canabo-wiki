@@ -12,6 +12,8 @@ x-canabo-tags:
   - "動画生成"
   - "音声"
   - "API"
+x-canabo-applies-to:
+  review_after: "2027-03-29"
 ---
 
 ## 要約

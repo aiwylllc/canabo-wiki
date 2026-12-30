@@ -11,6 +11,8 @@ x-canabo-tags:
   - "画像生成"
   - "透過PNG"
   - "アセット制作"
+x-canabo-applies-to:
+  review_after: "2027-03-29"
 ---
 
 ## 要約

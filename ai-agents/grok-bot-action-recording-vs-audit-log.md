@@ -12,6 +12,8 @@ x-canabo-tags:
   - "OpenTelemetry"
   - "自動化"
   - "運用監視"
+x-canabo-applies-to:
+  review_after: "2027-03-29"
 ---
 
 ## 要約
@@ -32,3 +34,7 @@ Grok Bot Enterprise向けの監査ログとAction Recordingを対象とする。
 
 出典:
 - https://docs.grok.com/grok-bot/security/logging-and-audit
+
+## 関連知識
+
+- [Grok BotのSlackイベントが発火しないときの確認順序](./grok-bot-routine-trigger-checks.md)

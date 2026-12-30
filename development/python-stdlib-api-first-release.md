@@ -9,6 +9,8 @@ x-canabo-kind: fact
 x-canabo-tags:
   - python
   - stdlib
+x-canabo-applies-to:
+  review_after: "2027-03-30"
 x-canabo-item-definition:
   - item_id: first_release
     item_name: "初出バージョン"
@@ -34,5 +36,5 @@ Python標準ライブラリに追加されたAPIを、初出バージョンお�
 - 内容: 対象APIがPython標準ライブラリに追加された最初のバージョン、概要、および公式出典URL。
 
 ## 利用・照合方法
-- 対象環境のPythonバージョンで該当APIが標準利用できるか確認する際の参照先として利用できます。
+- 対象環境のPythonバージョンで該当APIを標準ライブラリから利用できるか、初出バージョンと照合してください。
 - 仕様の詳細は、各エントリに記載されたPython公式ドキュメントで確認してください。

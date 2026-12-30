@@ -145,3 +145,8 @@ content: equal=False diffs=['content'] first_diff=(2, '62', '63') a={'size': 4, 
 - Python `codecs` モジュール（`codecs.BOM_UTF8`）: https://docs.python.org/3/library/codecs.html
 - Python 組み込み型（`bytes.removeprefix()`、`bytes.removesuffix()`）: https://docs.python.org/3/library/stdtypes.html
 - Python 組み込み関数（`open()` の既定値 `newline=None` とバイナリモード）: https://docs.python.org/3/library/functions.html
+
+## 関連知識
+
+- [Python csvで引用符内CRLFを保持する読み込み方](./python-csv-quoted-crlf.md)
+- [CPython版別 csv.readerのnewline挙動一覧](./cpython-csv-newline-observations.md)

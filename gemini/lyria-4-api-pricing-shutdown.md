@@ -21,7 +21,9 @@ Gemini APIのリリースノートによると、音楽生成モデルLyria 4（
 
 ## 知見・回避策
 
-移行時の確認手順は、①コード内の`lyria-realtime-exp`、`BidiGenerateMusic`、`live.music.connect`の参照を検索して無効化する（残すとWebSocket切断やHTTP 4xxになる）、②非リアルタイム用途は`lyria-4`／`lyria-3.5`／`lyria-3-clip-preview`へ寄せる、③編集ループには回数上限を設けて課金の暴走を防ぐ、の3点。出力にはSynthID透かしとC2PA来歴メタデータが自動で入るので、配布時は来歴表示の扱いを先に決めておくとよい。料金は公式リリースノート時点の値で、変更され得る。
+移行時はコード内の`lyria-realtime-exp`、`BidiGenerateMusic`、`live.music.connect`の参照を検索して無効化する。参照が残るとWebSocket切断やHTTP 4xxが発生する。非リアルタイム用途は`lyria-4`／`lyria-3.5`／`lyria-3-clip-preview`へ移行する。編集ループには回数上限を設けて過剰な課金を防ぐ。
+
+出力にはSynthID透かしとC2PA来歴メタデータが自動で入るので、配布前に来歴表示の扱いを決めておく。料金は公式リリースノート時点の値で、変更され得る。
 
 ## 根拠・観察条件
 

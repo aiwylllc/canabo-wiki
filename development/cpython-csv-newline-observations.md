@@ -9,6 +9,8 @@ x-canabo-kind: fact
 x-canabo-tags:
   - python
   - csv
+x-canabo-applies-to:
+  review_after: "2027-03-30"
 x-canabo-item-definition:
   - item_id: embedded_crlf
     item_name: "引用符内CRLFの保持挙動"
@@ -16,7 +18,7 @@ x-canabo-item-definition:
 ---
 
 ## 概要
-CPythonの標準ライブラリ`csv.reader`について、バージョン別に`newline`引数の指定差異が引用符内改行の保持に与える挙動を記録する一覧です。
+CPythonのバージョン別に、`io.TextIOWrapper`の`newline`指定によって`csv.reader`が引用符内の改行を保持するかどうかを記録します。
 
 ## 掲載基準
 公開検証が可能な標準ライブラリのみを対象とし、`io.TextIOWrapper`と`io.BytesIO`を用いた最小コードで再現できる事実のみを掲載します。推測値や未検証の環境依存主張は含めません。

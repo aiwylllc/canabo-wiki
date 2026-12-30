@@ -11,6 +11,9 @@ x-canabo-tags:
   - "Gemini Enterprise"
   - "管理者"
   - "アクセス制御"
+  - "エージェント"
+x-canabo-applies-to:
+  review_after: "2027-03-29"
 ---
 
 ## 要約

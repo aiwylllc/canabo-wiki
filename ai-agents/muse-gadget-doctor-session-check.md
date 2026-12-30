@@ -11,6 +11,9 @@ x-canabo-tags:
   - "Gadget SDK"
   - "Linux"
   - "障害切り分け"
+  - "muse"
+x-canabo-applies-to:
+  review_after: "2027-03-29"
 ---
 
 ## 要約
@@ -31,3 +34,7 @@ x-canabo-tags:
 
 出典:
 - https://github.com/meta/muse-gadget-sdk/blob/main/linux/README.md#manage-it
+
+## 関連知識
+
+- [MuseのLinux機器連携では切断をコマンド停止とみなさない](./muse-gadget-disconnect-execution-safety.md)

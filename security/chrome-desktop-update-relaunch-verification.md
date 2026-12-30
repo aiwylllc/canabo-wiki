@@ -11,6 +11,9 @@ x-canabo-tags:
   - "セキュリティ更新"
   - "ブラウザ"
   - "更新管理"
+  - "セキュリティ"
+x-canabo-applies-to:
+  review_after: "2027-03-29"
 ---
 
 ## 要約
@@ -32,3 +35,7 @@ Chrome Desktopの通常の安定版。管理対象端末、Extended Stable、Lin
 出典:
 - https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01147941507.html
 - https://support.google.com/chrome/answer/95414?hl=en
+
+## 関連知識
+
+- [Chrome 159.0.8154.112未満のFileAPI脆弱性（CVE-2026-155242）：再起動まで含めて更新確認する](./chrome-159-fileapi-cve-2026-155242.md)

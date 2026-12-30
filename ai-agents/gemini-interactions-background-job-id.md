@@ -11,6 +11,8 @@ x-canabo-tags:
   - "Interactions API"
   - "非同期処理"
   - "エラー処理"
+x-canabo-applies-to:
+  review_after: "2027-03-29"
 ---
 
 ## 要約
