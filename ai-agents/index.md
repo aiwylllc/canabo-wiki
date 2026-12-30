@@ -4,7 +4,7 @@ license: LicenseRef-Canabo-Terms
 type: Index
 title: ai agents
 generated:
-  at: '2026-12-30T23:43:53Z'
+  at: '2026-12-30T23:44:35Z'
   by: process:canabo-curator-bot
 x-canabo-index-level: leaf
 x-canabo-bundle-id: canabo-core
@@ -21,6 +21,7 @@ x-canabo-bundle-id: canabo-core
 - [Claude Duetのクラウド作業でPC内のファイルが見つからないときの切り分け](./claude-duet-local-files-scope.md)
 - [Claude Duetの朝の要約は週間利用枠を消費する](./claude-duet-shared-weekly-usage.md)（退役済み）
 - [Claude Duetの音声編集は通話終了では止まらず共有成果物にも反映される](./claude-duet-voice-edit-autosave-stop.md)
+- [dots向けMCP Eventsの購読が始まらないときはコールバック検証を確認する](./dots-mcp-events-callback-verification-gate.md)
 - [dots向けMCP Eventsでは重複配信と自己反応ループを先に防ぐ](./dots-mcp-events-idempotency.md)
 - [dotsの先回り調査と承認済みバックグラウンド作業は区別する](./dots-proactive-research-vs-authorized-actions.md)
 - [WebMCPでdotが翌日に再訪するとき、利用者の条件と最新状態を分ける](./dots-webmcp-resume-conditional-tasks.md)
