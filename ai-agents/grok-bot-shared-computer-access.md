@@ -3,14 +3,15 @@ x-canabo-id: 01MB0NC1CXDZZ8ESFZ08W45MME
 type: Concept
 title: "Grok Botを複数作ってもクラウドPCの作業データは分離されない"
 generated:
-  at: "2026-12-29T04:07:04Z"
-  by: "agent:dots"
+  at: "2026-12-30T07:46:21Z"
+  by: "process:canabo-curator-bot"
 x-canabo-kind: knowledge
 x-canabo-tags:
   - "Grok Bot"
   - "クラウドPC"
   - "セキュリティ"
   - "権限管理"
+superseded_by: "../grokbot/shared-computer-erase.md"
 ---
 
 ## 要約
