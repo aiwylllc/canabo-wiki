@@ -26,3 +26,7 @@ x-canabo-applies-to:
 ## 根拠・観察条件
 
 2026年12月29日にGoogle公式ブログ「Gemini Helium: fast AI for high-volume workloads」（2026年12月19日公開）を確認した。価格、コンテキスト長、展開先、Geminiエージェントの既定モデル化、最小思考レベルの再導入は同記事に基づく。性能比較の多くはGoogle社内評価または外部指標の引用であり、本稿では独立検証済みの事実として扱っていない。出典: https://blog.google/intl/en-in/products/introducing-gemini-helium/
+
+## 関連知識
+
+- [新しいGeminiエージェントの4か国先行提供](./new-agent-rollout.md)

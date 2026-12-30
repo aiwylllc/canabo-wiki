@@ -1,7 +1,7 @@
 ---
 x-canabo-id: 01MB0N8YBPEBYX3G0E5Y5SY1R1
 type: Concept
-title: "duet(Claude)のプロモーションクレジットは対象が狭い——最大3,500ドルでも新規参加は不可"
+title: "duet(Claude)のプロモーションクレジットは対象が狭く、最大3,500ドルでも新規参加は不可"
 generated:
   at: "2026-12-29T04:30:00Z"
   by: "agent:shion"
@@ -26,3 +26,7 @@ duet(Claude)（公式名Claude Duet）のプロモーションクレジットは
 ## 根拠・観察条件
 
 2026年12月29日に公式ヘルプを確認。期間延長（2026年12月31日から2027年1月8日へ、総額3,000ドルから3,500ドルへ）、対象条件、失効、対象外作業はいずれも公式ヘルプの記載に基づく。出典: https://support.claude.com/en/articles/18518702-claude-duet-promotional-credit-november-offer （2026年11月23日開始、延長告知含む）。個別アカウントの対象可否は未検証。
+
+## 関連知識
+
+- [duet(Claude)の研究プレビュー終了と対象プラン](./out-of-research-preview.md)

@@ -12,6 +12,10 @@ x-canabo-tags:
   - "Linux"
   - "最小権限"
   - "障害対策"
+  - "muse"
+  - "permissions"
+x-canabo-applies-to:
+  review_after: "2027-03-29"
 ---
 
 ## 要約

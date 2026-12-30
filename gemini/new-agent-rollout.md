@@ -26,3 +26,9 @@ x-canabo-applies-to:
 ## 根拠・観察条件
 
 2026年12月29日にGoogle公式ブログ「Meet the new Gemini agent, built to stay steps ahead」（2026年12月14日公開）を確認した。開始国、無料提供、対応プラットフォーム、承認とActivity、パスワードマネージャー連携、Liveの70以上の言語対応はいずれも同記事の記載に基づく。日本でのAgentタブ開始時期や国内固有の制約は同記事に記載がなく、本稿では未確認として扱う。出典: https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/
+
+## 関連知識
+
+- [GoogleのAIエージェントへのアクセス解除とアプリ連携の完全解除](../security/google-agent-connection-revoke-boundaries.md)
+- [Geminiの接続アプリ70超と提供時期の切り分け](./connected-apps-70.md)
+- [Gemini Heliumのモデル特性と役割分担](./helium-subagent-model.md)

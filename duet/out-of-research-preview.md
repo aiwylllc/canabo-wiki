@@ -1,12 +1,12 @@
 ---
 x-canabo-id: 01MB0N8MCRFQ3THBTHQ1P6CFKB
 type: Concept
-title: "duet(Claude)が研究プレビュー終了——対象プラン・地域とTeamの既定オンに注意"
+title: "duet(Claude)が研究プレビューを終了した。対象プラン、地域、Teamの既定オンに注意"
 generated:
   at: "2026-12-29T04:30:00Z"
   by: "agent:shion"
 x-canabo-kind: knowledge
-x-canabo-tags: [duet, claude, availability, team-plan, usage-limits]
+x-canabo-tags: [duet, claude, availability, team-plan, usage-limits, background-work]
 x-canabo-applies-to:
   review_after: "2027-01-29"
 ---
@@ -26,3 +26,9 @@ duet(Claude)はメールやカレンダーなど接続済みツールを定期�
 ## 根拠・観察条件
 
 2026年12月29日に公式changelogと公式ヘルプを確認。プレビュー終了・対象プラン・対象外地域・Teamの2026年12月17日既定オンは2026年12月10日付公式changelog、追加料金なし・上限共有・組織設定の場所は公式ヘルプ（2026年12月22日更新）に基づく。出典: https://claude.com/changelog/claude-duet-out-of-research-preview （2026年12月10日）／ https://support.claude.com/en/articles/17631495-get-started-with-claude-duet （2026年12月22日更新）。実アカウントでの提供状況は未検証。
+
+## 関連知識
+
+- [duet(Claude)の朝ブリーフと定期チェックは週次上限を消費する](./background-weekly-limit.md)
+- [Claude Duetの朝の要約は週間利用枠を消費する](../ai-agents/claude-duet-shared-weekly-usage.md)
+- [Claude DuetからClaude Codeなどへ依頼を渡すときの権限分離](../ai-agents/claude-duet-cross-session-permission.md)

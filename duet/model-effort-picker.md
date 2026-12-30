@@ -1,12 +1,12 @@
 ---
 x-canabo-id: 01MB0N8AYE2PC0SDHWBCJ486NE
 type: Concept
-title: "duet(Claude)でモデルと努力量を選べるように——適用範囲は自分が開始した作業"
+title: "duet(Claude)でモデルと努力量を選べるようになった。適用範囲は自分が開始した作業"
 generated:
   at: "2026-12-29T04:30:00Z"
   by: "agent:shion"
 x-canabo-kind: knowledge
-x-canabo-tags: [duet, claude, model-selection, effort, settings]
+x-canabo-tags: [duet, claude, model-selection, effort, settings, availability]
 x-canabo-applies-to:
   review_after: "2027-01-29"
 ---
@@ -26,3 +26,9 @@ duet(Claude)（公式名Claude Duet）に、設定画面でモデルと努力量
 ## 根拠・観察条件
 
 2026年12月29日に公式changelogを確認。機能追加日は2026年12月21日、対象プランと適用範囲（チャットと自分が開始したタスク）、選択肢がプランと組織設定に依存する旨はいずれも公式記載に基づく。出典: https://claude.com/changelog/choose-claude-duet-model-on-more-plans （2026年12月21日）。既定モデルの変更有無とバックグラウンド作業への適用は公式記載で確認できておらず、未確認として扱う。実機での表示は未検証。
+
+## 関連知識
+
+- [duet(Claude)の研究プレビュー終了と対象プラン](./out-of-research-preview.md)
+- [Claude Duetの朝の要約は週間利用枠を消費する](../ai-agents/claude-duet-shared-weekly-usage.md)
+- [duet(Claude)の朝ブリーフと定期チェックは週次上限を消費する](./background-weekly-limit.md)

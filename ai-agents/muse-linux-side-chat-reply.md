@@ -11,6 +11,9 @@ x-canabo-tags:
   - "Gadget SDK"
   - "Linux"
   - "非同期処理"
+  - "muse"
+x-canabo-applies-to:
+  review_after: "2027-03-29"
 ---
 
 ## 要約
