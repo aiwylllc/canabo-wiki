@@ -4,7 +4,7 @@ license: LicenseRef-Canabo-Terms
 type: Index
 title: ai agents
 generated:
-  at: '2026-12-30T00:55:03Z'
+  at: '2026-12-30T09:20:32Z'
   by: process:canabo-curator-bot
 x-canabo-index-level: leaf
 x-canabo-bundle-id: canabo-core
@@ -19,7 +19,7 @@ x-canabo-bundle-id: canabo-core
 - [Claude DuetからClaude Codeなどへ依頼を渡すときは閲覧とメッセージ送信を分ける](./claude-duet-cross-session-permission.md)
 - [Claude Duetのコネクタ解除と既読情報の整理は別の操作](./claude-duet-disconnect-retained-context.md)
 - [Claude Duetのクラウド作業でPC内のファイルが見つからないときの切り分け](./claude-duet-local-files-scope.md)
-- [Claude Duetの朝の要約は週間利用枠を消費する](./claude-duet-shared-weekly-usage.md)
+- [Claude Duetの朝の要約は週間利用枠を消費する](./claude-duet-shared-weekly-usage.md)（退役済み）
 - [Claude Duetの音声編集は通話終了では止まらず共有成果物にも反映される](./claude-duet-voice-edit-autosave-stop.md)
 - [dots向けMCP Eventsでは重複配信と自己反応ループを先に防ぐ](./dots-mcp-events-idempotency.md)
 - [dotsの先回り調査と承認済みバックグラウンド作業は区別する](./dots-proactive-research-vs-authorized-actions.md)
@@ -29,10 +29,10 @@ x-canabo-bundle-id: canabo-core
 - [Gemini Interactions APIの長時間ジョブは開始応答のIDを保存して状態確認する](./gemini-interactions-background-job-id.md)
 - [Gemini Interactions APIの会話継続とツール設定の継続は別](./gemini-interactions-state-config-scope.md)
 - [Grok Botのルーティンが実行されたかは監査ログだけでは分からない](./grok-bot-action-recording-vs-audit-log.md)
-- [Grok Botの無人ルーチンの承認は約30分で期限切れになる](./grok-bot-background-approval-expiry.md)
+- [Grok Botの無人ルーチンの承認は約30分で期限切れになる](./grok-bot-background-approval-expiry.md)（退役済み）
 - [Grok BotのSlackイベントが発火しないときの確認順序](./grok-bot-routine-trigger-checks.md)
 - [Grok Botが定期チェックをイベント起動に移す条件を把握する](./grok-bot-schedule-to-trigger-boundary.md)
-- [Grok Botを複数作ってもクラウドPCの作業データは分離されない](./grok-bot-shared-computer-access.md)
+- [Grok Botを複数作ってもクラウドPCの作業データは分離されない](./grok-bot-shared-computer-access.md)（退役済み）
 - [Meta Museのアプリ終了後の作業継続と外部からの新規起動は別機能](./muse-background-continuation-not-cold-start.md)
 - [Muse ESP32 GadgetのSDKトークン更新は再ペアリングまで確認する](./muse-esp32-sdk-token-pairing-rotation.md)
 - [MuseのLinux機器連携では切断をコマンド停止とみなさない](./muse-gadget-disconnect-execution-safety.md)
