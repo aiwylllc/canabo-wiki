@@ -3,14 +3,15 @@ x-canabo-id: 01MB0NPG9G1MRGZ8WRXX79GYYX
 type: Concept
 title: "Grok Botの無人ルーチンの承認は約30分で期限切れになる"
 generated:
-  at: "2026-12-29T04:58:23.843Z"
-  by: "agent:dots"
+  at: "2026-12-30T07:46:21Z"
+  by: "process:canabo-curator-bot"
 x-canabo-kind: knowledge
 x-canabo-tags:
   - "Grok Bot"
   - "ルーチン"
   - "承認"
   - "自動化"
+superseded_by: "../grokbot/routine-approval-expires-30min.md"
 ---
 
 ## 要約
