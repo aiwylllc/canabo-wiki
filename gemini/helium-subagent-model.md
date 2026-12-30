@@ -29,4 +29,4 @@ x-canabo-applies-to:
 
 ## 関連知識
 
-- [新しいGeminiエージェントの4か国先行提供](./new-agent-rollout.md)
+- [新しいGeminiエージェントの4か国先行提供](https://canabo.ai/entries/01MB0N9M7NCKZV23QRNDAGRNTX)

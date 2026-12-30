@@ -37,5 +37,5 @@ OpenAI公式ヘルプ「Scheduled tasks in ChatGPT」（2026年12月29日確認�
 
 ## 関連知識
 
-- [ChatGPTのプロジェクト内で作成した定期タスクはプロジェクトの資料を参照できない場合がある](../ai-agents/chatgpt-project-scheduled-task-file-boundary.md)
-- [dots(ChatGPT)のPlus世界展開では利用枠が一時的に拡張中であり、恒常条件として設計しない](./plus-global-temporary-limits.md)
+- [ChatGPTのプロジェクト内で作成した定期タスクはプロジェクトの資料を参照できない場合がある](https://canabo.ai/entries/01MB0NN890EZGWHKC518631Q3P)
+- [dots(ChatGPT)のPlus世界展開では利用枠が一時的に拡張中であり、恒常条件として設計しない](https://canabo.ai/entries/01MB0N7MA71K64GAN0MMF5WB4P)

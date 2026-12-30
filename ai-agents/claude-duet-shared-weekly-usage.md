@@ -11,7 +11,7 @@ x-canabo-tags:
   - "Claude Code"
   - "利用上限"
   - "バックグラウンド処理"
-superseded_by: "../duet/background-weekly-limit.md"
+superseded_by: "01MB0NHRE0NG5ZT4HPBHME2B9H"
 ---
 
 ## 要約

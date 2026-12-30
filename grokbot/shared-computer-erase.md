@@ -29,4 +29,4 @@ Grokbot（公式名Grok Bot）では、同一アカウントの全Botが1台の�
 
 ## 関連知識
 
-- [GrokbotのSalesforce連携（ベータ）は接続形態で権限の効き方が変わる](./salesforce-beta-permissions.md)
+- [GrokbotのSalesforce連携（ベータ）は接続形態で権限の効き方が変わる](https://canabo.ai/entries/01MB0NACH2PKQ0DK4HM0JJBHY7)

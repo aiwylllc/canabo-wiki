@@ -29,4 +29,4 @@ Meta公式ページ（https://ai.meta.com/muse/ 、2026年12月29日確認）に
 
 ## 関連知識
 
-- [MUSEの料金はPower月20ドル・Maximum月100ドル：差は週次トークン枠と電話回数、無料枠の数値は未公表](./power-maximum-weekly-tokens.md)
+- [MUSEの料金はPower月20ドル・Maximum月100ドル：差は週次トークン枠と電話回数、無料枠の数値は未公表](https://canabo.ai/entries/01MB0NPPSH603V4SSVVVVPVNB0)

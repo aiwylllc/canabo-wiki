@@ -37,5 +37,5 @@ OpenAIのdotsプライバシー・安全性FAQに記載された先回り調査�
 
 ## 関連知識
 
-- [dots(ChatGPT)の専用メールアドレスは転送・CCで仕事を渡せるが、返信先と自動送信の範囲に注意](../dots/email-dotmail.md)
-- [dots(ChatGPT)のChatGPT Walletは米国Plus/Pro向けで承認必須、2026年12月29日時点で一時停止中](../dots/wallet-temporarily-unavailable.md)
+- [dots(ChatGPT)の専用メールアドレスは転送・CCで仕事を渡せるが、返信先と自動送信の範囲に注意](https://canabo.ai/entries/01MB0N7A1WAAP79GHTZ8EXBDB6)
+- [dots(ChatGPT)のChatGPT Walletは米国Plus/Pro向けで承認必須、2026年12月29日時点で一時停止中](https://canabo.ai/entries/01MB0N7XSM23PRXY9GDH6SXENM)

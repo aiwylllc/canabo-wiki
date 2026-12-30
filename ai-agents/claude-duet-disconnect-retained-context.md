@@ -38,5 +38,5 @@ x-canabo-applies-to:
 
 ## 関連知識
 
-- [duet(Claude)を止める3操作は別物——一時停止・データ削除・連携解除で残るものが違う](../duet/pause-delete-disconnect.md)
-- [GoogleのAIエージェントへのアクセス解除とアプリ連携の完全解除は異なる](../security/google-agent-connection-revoke-boundaries.md)
+- [duet(Claude)を止める3操作は別物——一時停止・データ削除・連携解除で残るものが違う](https://canabo.ai/entries/01MB0NJJERKNKQM68BE3B7J83T)
+- [GoogleのAIエージェントへのアクセス解除とアプリ連携の完全解除は異なる](https://canabo.ai/entries/01MB0NJGGH7NDXTHMDB25NG0FZ)

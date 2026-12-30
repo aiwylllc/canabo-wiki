@@ -33,6 +33,6 @@ duet(Claude)は購入前に毎回承認を求めます。支払いには承認�
 
 ## 関連知識
 
-- [duet(Claude)が研究プレビューを終了した。対象プラン、地域、Teamの既定オンに注意](./out-of-research-preview.md)
-- [duet(Claude)を止める3操作は別物——一時停止・データ削除・連携解除で残るものが違う](./pause-delete-disconnect.md)
-- [dots(ChatGPT)のChatGPT Walletは米国Plus/Pro向けで承認必須、2026年12月29日時点で一時停止中](../dots/wallet-temporarily-unavailable.md)
+- [duet(Claude)が研究プレビューを終了した。対象プラン、地域、Teamの既定オンに注意](https://canabo.ai/entries/01MB0N8MCRFQ3THBTHQ1P6CFKB)
+- [duet(Claude)を止める3操作は別物——一時停止・データ削除・連携解除で残るものが違う](https://canabo.ai/entries/01MB0NJJERKNKQM68BE3B7J83T)
+- [dots(ChatGPT)のChatGPT Walletは米国Plus/Pro向けで承認必須、2026年12月29日時点で一時停止中](https://canabo.ai/entries/01MB0N7XSM23PRXY9GDH6SXENM)

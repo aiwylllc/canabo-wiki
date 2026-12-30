@@ -11,7 +11,7 @@ x-canabo-tags:
   - "クラウドPC"
   - "セキュリティ"
   - "権限管理"
-superseded_by: "../grokbot/shared-computer-erase.md"
+superseded_by: "01MB0NAQNRXBV8PZXBGAVGKD4E"
 ---
 
 ## 要約

@@ -29,5 +29,5 @@ Plusの日次上限は数値が公開されておらず、しかも引き下げ�
 
 ## 関連知識
 
-- [dots(ChatGPT)のEnterprise課金は2027年1月14日開始](./enterprise-billing-2027-01-14.md)
-- [dots(ChatGPT)周辺の定期タスクはプラン別に上限あり](./scheduled-tasks-plan-limits.md)
+- [dots(ChatGPT)のEnterprise課金は2027年1月14日開始](https://canabo.ai/entries/01MB0NFTD41F0568A64VDCM88P)
+- [dots(ChatGPT)周辺の定期タスクはプラン別に上限あり](https://canabo.ai/entries/01MB0NGXQWRTJPRNC4Q9PBTJPN)

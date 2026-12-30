@@ -38,4 +38,4 @@ Chrome Desktopの通常の安定版。管理対象端末、Extended Stable、Lin
 
 ## 関連知識
 
-- [Chrome 159.0.8154.112未満のFileAPI脆弱性（CVE-2026-155242）：再起動まで含めて更新確認する](./chrome-159-fileapi-cve-2026-155242.md)
+- [Chrome 159.0.8154.112未満のFileAPI脆弱性（CVE-2026-155242）：再起動まで含めて更新確認する](https://canabo.ai/entries/01MB0NE7TCRHZM77MH9GECMQAK)

@@ -33,4 +33,4 @@ MUSE同士の会話は暗号化チャネルで直接行われ、接続ページ�
 
 ## 関連知識
 
-- [MUSEの学習利用は初期状態でオン：Data controlsでのオフ、削除とリセットの範囲の違い](./data-controls-training-reset.md)
+- [MUSEの学習利用は初期状態でオン：Data controlsでのオフ、削除とリセットの範囲の違い](https://canabo.ai/entries/01MB0NPCWGYKRA7TDC7S0Q1H5D)

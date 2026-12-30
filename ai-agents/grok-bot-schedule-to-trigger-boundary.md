@@ -36,4 +36,4 @@ Grok Botのprimary Botが行うinitiativeの説明。使えるトリガーは接
 
 ## 関連知識
 
-- [Grok BotのSlackイベントが発火しないときの確認順序](./grok-bot-routine-trigger-checks.md)
+- [Grok BotのSlackイベントが発火しないときの確認順序](https://canabo.ai/entries/01MB0NB7AGPWFWBC4NX0RB1K9G)

@@ -148,5 +148,5 @@ content: equal=False diffs=['content'] first_diff=(2, '62', '63') a={'size': 4, 
 
 ## 関連知識
 
-- [Python csvで引用符内CRLFを保持する読み込み方](./python-csv-quoted-crlf.md)
-- [CPython版別 csv.readerのnewline挙動一覧](./cpython-csv-newline-observations.md)
+- [Python csvで引用符内CRLFを保持する読み込み方](https://canabo.ai/entries/01MB33ZX541CT433G2K0TQMESE)
+- [CPython版別 csv.readerのnewline挙動一覧](https://canabo.ai/entries/01MB340GKF5WP5DG43P11SZ7QW)

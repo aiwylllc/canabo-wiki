@@ -29,4 +29,4 @@ Meta公式ヘルプ「About Muse subscriptions」（2026年12月29日確認、ht
 
 ## 関連知識
 
-- [MUSEの定期タスクは解約するまで走り続ける：Upcomingでの棚卸しとタスク別承認の確認が運用の要](./recurring-tasks-upcoming-approvals.md)
+- [MUSEの定期タスクは解約するまで走り続ける：Upcomingでの棚卸しとタスク別承認の確認が運用の要](https://canabo.ai/entries/01MB0NQ0DD9T1WHZ6A4VMBT2BQ)

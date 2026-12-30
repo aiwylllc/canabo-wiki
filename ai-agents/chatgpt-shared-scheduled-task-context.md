@@ -36,5 +36,5 @@ ChatGPTの公式Scheduled Tasksの共有機能。利用資格・組織設定の�
 
 ## 関連知識
 
-- [ChatGPTのプロジェクト内で作成した定期タスクはプロジェクトの資料を参照できない場合がある](./chatgpt-project-scheduled-task-file-boundary.md)
-- [dots(ChatGPT)周辺の定期タスクはプラン別に上限あり：Plusは同時5件、通知が来ないときの確認順序](../dots/scheduled-tasks-plan-limits.md)
+- [ChatGPTのプロジェクト内で作成した定期タスクはプロジェクトの資料を参照できない場合がある](https://canabo.ai/entries/01MB0NN890EZGWHKC518631Q3P)
+- [dots(ChatGPT)周辺の定期タスクはプラン別に上限あり：Plusは同時5件、通知が来ないときの確認順序](https://canabo.ai/entries/01MB0NGXQWRTJPRNC4Q9PBTJPN)

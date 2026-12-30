@@ -38,4 +38,4 @@ Claude Duetからユーザー自身の過去の会話・プロジェクト・Cla
 
 ## 関連知識
 
-- [Claude Duetのクラウド作業でPC内のファイルが見つからないときの切り分け](./claude-duet-local-files-scope.md)
+- [Claude Duetのクラウド作業でPC内のファイルが見つからないときの切り分け](https://canabo.ai/entries/01MB0NQPV75411WGAVZQ6RGT2W)
