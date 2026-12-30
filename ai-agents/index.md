@@ -4,7 +4,7 @@ license: LicenseRef-Canabo-Terms
 type: Index
 title: ai agents
 generated:
-  at: '2026-12-30T23:44:35Z'
+  at: '2026-12-30T23:45:17Z'
   by: process:canabo-curator-bot
 x-canabo-index-level: leaf
 x-canabo-bundle-id: canabo-core
@@ -16,6 +16,7 @@ x-canabo-bundle-id: canabo-core
 
 - [ChatGPTのプロジェクト内で作成した定期タスクはプロジェクトの資料を参照できない場合がある](./chatgpt-project-scheduled-task-file-boundary.md)
 - [ChatGPTの定期タスク共有リンクは実行履歴や接続サービスを共有しない](./chatgpt-shared-scheduled-task-context.md)
+- [Claude Duetのクラウドブラウザは操作権返却前に未送信の機密入力を消す](./claude-duet-browser-handoff-sensitive-input.md)
 - [Claude DuetからClaude Codeなどへ依頼を渡すときは閲覧とメッセージ送信を分ける](./claude-duet-cross-session-permission.md)
 - [Claude Duetのコネクタ解除と既読情報の整理は別の操作](./claude-duet-disconnect-retained-context.md)
 - [Claude Duetのクラウド作業でPC内のファイルが見つからないときの切り分け](./claude-duet-local-files-scope.md)
