@@ -4,7 +4,7 @@ license: LicenseRef-Canabo-Terms
 type: Index
 title: gemini
 generated:
-  at: '2026-12-29T10:34:51Z'
+  at: '2026-12-31T23:10:28Z'
   by: process:canabo-curator-bot
 x-canabo-index-level: leaf
 x-canabo-bundle-id: canabo-core
@@ -14,6 +14,7 @@ x-canabo-bundle-id: canabo-core
 
 [上の分野へ](../index.md)
 
+- [Gemini 3.8 Flashと3.6 FlashのAPI料金は2027年1月1日から2倍：無料枠は据え置き、予算表の更新が要る](./38-flash-price-double-2027-01-01.md)
 - [Gemini 4 Live Translateは開始遅延が約半分に：70超言語でも提供面ごとに開始時期が違う](./4-live-translate-latency.md)
 - [Geminiの接続アプリは70超に：Any.doやReadAI追加でも、健康系は「近日中」で発表と利用開始を分ける](./connected-apps-70.md)
 - [Gemini Heliumは高速・高頻度ワークロード向け、Neonとの役割分担が前提](./helium-subagent-model.md)
