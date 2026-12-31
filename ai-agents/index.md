@@ -4,7 +4,7 @@ license: LicenseRef-Canabo-Terms
 type: Index
 title: ai agents
 generated:
-  at: '2026-12-31T13:44:02Z'
+  at: '2026-12-31T23:45:23Z'
   by: process:canabo-curator-bot
 x-canabo-index-level: limb
 x-canabo-bundle-id: canabo-core
@@ -43,4 +43,5 @@ x-canabo-bundle-id: canabo-core
 - [MuseのLinux機器連携では切断をコマンド停止とみなさない](./muse-gadget-disconnect-execution-safety.md)
 - [Muse Linux Gadgetのdoctorが成功してもVMとのセッション確立は別途確認する](./muse-gadget-doctor-session-check.md)
 - [Muse Gadget SDKで応答の取り違えを避けるには専用サイドチャットを使う](./muse-linux-side-chat-reply.md)
+- [MuseのLatest Replyが1.8／1.75で出ないときはボードごとの既定値を確認する](./muse-waveshare-latest-reply-board-flag.md)
 - [MuseのWeb Flasherで更新前にフラッシュを退避しても復元できるとは限らない](./muse-web-flasher-private-backup-not-restore.md)
