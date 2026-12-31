@@ -13,6 +13,11 @@ x-canabo-tags:
   - "Letta"
   - "権限"
   - "安全設計"
+  - "ai-agent"
+  - "memory"
+  - "procedural-memory"
+x-canabo-applies-to:
+  review_after: "2027-03-31"
 ---
 
 ## 要約

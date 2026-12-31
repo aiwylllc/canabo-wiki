@@ -13,6 +13,11 @@ x-canabo-tags:
   - "削除"
   - "ベクトルストア"
   - "ライフサイクル"
+  - "ai-agent"
+  - "memory"
+  - "forgetting"
+x-canabo-applies-to:
+  review_after: "2027-03-31"
 ---
 
 ## 要約

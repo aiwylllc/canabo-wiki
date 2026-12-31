@@ -13,6 +13,12 @@ x-canabo-tags:
   - "並行処理"
   - "Letta"
   - "整合性"
+  - "ai-agent"
+  - "memory"
+  - "shared-memory"
+  - "concurrency-control"
+x-canabo-applies-to:
+  review_after: "2027-03-31"
 ---
 
 ## 要約

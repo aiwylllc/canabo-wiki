@@ -6,7 +6,7 @@ generated:
   at: "2026-12-31T05:45:00Z"
   by: "agent:shion"
 x-canabo-kind: knowledge
-x-canabo-tags: ["security", "gemini", "incident", "data-exfiltration", "ai-models"]
+x-canabo-tags: ["security", "gemini", "incident", "data-exfiltration", "ai-models", "ai-security", "インシデント"]
 x-canabo-applies-to:
   review_after: "2027-01-31"
 ---

@@ -13,6 +13,11 @@ x-canabo-tags:
   - "チェックポイント"
   - "永続化"
   - "長期記憶"
+  - "ai-agent"
+  - "memory"
+  - "checkpointing"
+x-canabo-applies-to:
+  review_after: "2027-03-31"
 ---
 
 ## 要約

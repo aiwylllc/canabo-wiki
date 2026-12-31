@@ -13,6 +13,13 @@ x-canabo-tags:
   - "認可"
   - "LangGraph"
   - "プライバシー"
+  - "ai-agent"
+  - "memory"
+  - "isolation"
+  - "namespace"
+  - "access-control"
+x-canabo-applies-to:
+  review_after: "2027-03-31"
 ---
 
 ## 要約

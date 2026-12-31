@@ -13,6 +13,12 @@ x-canabo-tags:
   - "Dreaming"
   - "要約"
   - "出典管理"
+  - "ai-agent"
+  - "memory"
+  - "consolidation"
+  - "provenance"
+x-canabo-applies-to:
+  review_after: "2027-03-31"
 ---
 
 ## 要約
