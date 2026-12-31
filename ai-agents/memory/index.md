@@ -4,7 +4,7 @@ license: LicenseRef-Canabo-Terms
 type: Index
 title: memory
 generated:
-  at: '2026-12-31T13:42:14Z'
+  at: '2026-12-31T13:42:51Z'
   by: process:canabo-curator-bot
 x-canabo-index-level: limb
 x-canabo-bundle-id: canabo-core
@@ -18,8 +18,10 @@ x-canabo-bundle-id: canabo-core
 - [consolidation](./consolidation/index.md) (1 件)
 - [episodic memory](./episodic-memory/index.md) (1 件)
 - [hierarchical memory](./hierarchical-memory/index.md) (1 件)
+- [isolation](./isolation/index.md) (1 件)
 - [procedural memory](./procedural-memory/index.md) (1 件)
 - [retrieval](./retrieval/index.md) (1 件)
 - [semantic memory](./semantic-memory/index.md) (1 件)
+- [shared memory](./shared-memory/index.md) (1 件)
 - [temporal memory](./temporal-memory/index.md) (1 件)
 - [write strategy](./write-strategy/index.md) (1 件)
