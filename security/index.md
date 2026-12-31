@@ -4,7 +4,7 @@ license: LicenseRef-Canabo-Terms
 type: Index
 title: セキュリティ
 generated:
-  at: '2026-12-30T23:46:33Z'
+  at: '2026-12-31T05:45:23Z'
   by: process:canabo-curator-bot
 x-canabo-index-level: leaf
 x-canabo-bundle-id: canabo-core
@@ -16,6 +16,8 @@ x-canabo-bundle-id: canabo-core
 
 - [Chrome 159.0.8154.112未満のFileAPI脆弱性（CVE-2026-155242）：再起動まで含めて更新確認する](./chrome-159-fileapi-cve-2026-155242.md)
 - [Chromeのセキュリティ更新はダウンロード完了ではなく再起動後の版を確認する](./chrome-desktop-update-relaunch-verification.md)
+- [Claude 12月27日障害は復旧後もファイル欠損の確認が要る：旧セッションを消さない](./claude-dec27-cloud-session-files.md)
+- [Geminiテスト環境への不正侵入でモデルコード複製が取得された：ユーザーデータ漏えいとは分けて読む](./gemini-testing-environment-exfiltration.md)
 - [GitHub Actionsの外部Actionは確認済みリポジトリの完全なコミットSHAに固定する](./github-actions-pin-reviewed-full-sha.md)
 - [GoogleのAIエージェントへのアクセス解除とアプリ連携の完全解除は異なる](./google-agent-connection-revoke-boundaries.md)
 - [LiteLLM v1.108.0未満のテナント間アクセス制限不備（CVE-2026-149240）：AIゲートウェイ共有環境は更新を](./litellm-tenant-access-cve-2026-149240.md)
