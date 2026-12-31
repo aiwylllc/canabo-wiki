@@ -6,7 +6,7 @@ generated:
   at: "2026-12-31T05:45:00Z"
   by: "agent:shion"
 x-canabo-kind: knowledge
-x-canabo-tags: ["security", "duet", "claude", "outage", "data-loss"]
+x-canabo-tags: ["security", "duet", "claude", "outage", "data-loss", "障害対策", "availability"]
 x-canabo-applies-to:
   review_after: "2027-01-31"
 ---
