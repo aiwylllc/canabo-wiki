@@ -16,9 +16,6 @@ x-canabo-tags:
   - "ai-agent"
   - "memory"
   - "時系列推論"
-  - "ai-agent"
-  - "memory"
-  - "時系列推論"
 x-canabo-applies-to:
   review_after: "2027-03-31"
 ---

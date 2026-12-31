@@ -18,11 +18,6 @@ x-canabo-tags:
   - "security"
   - "セキュリティ"
   - "prompt-injection"
-  - "ai-agent"
-  - "memory"
-  - "security"
-  - "セキュリティ"
-  - "prompt-injection"
 x-canabo-applies-to:
   review_after: "2027-03-31"
 ---

@@ -17,10 +17,6 @@ x-canabo-tags:
   - "memory"
   - "RAG"
   - "時間フィルター"
-  - "ai-agent"
-  - "memory"
-  - "RAG"
-  - "時間フィルター"
 x-canabo-applies-to:
   review_after: "2027-03-31"
 ---

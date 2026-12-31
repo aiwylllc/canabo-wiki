@@ -16,9 +16,6 @@ x-canabo-tags:
   - "ai-agent"
   - "memory"
   - "semantic-memory"
-  - "ai-agent"
-  - "memory"
-  - "semantic-memory"
 x-canabo-applies-to:
   review_after: "2027-03-31"
 ---

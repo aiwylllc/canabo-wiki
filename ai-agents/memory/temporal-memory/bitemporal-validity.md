@@ -16,9 +16,6 @@ x-canabo-tags:
   - "ai-agent"
   - "memory"
   - "bitemporal"
-  - "ai-agent"
-  - "memory"
-  - "bitemporal"
 x-canabo-applies-to:
   review_after: "2027-03-31"
 ---

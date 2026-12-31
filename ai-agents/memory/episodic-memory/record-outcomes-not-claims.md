@@ -16,9 +16,6 @@ x-canabo-tags:
   - "ai-agent"
   - "memory"
   - "episodic-memory"
-  - "ai-agent"
-  - "memory"
-  - "episodic-memory"
 x-canabo-applies-to:
   review_after: "2027-03-31"
 ---
