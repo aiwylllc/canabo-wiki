@@ -13,7 +13,7 @@ x-canabo-tags:
   - "トークン管理"
   - "muse"
 x-canabo-applies-to:
-  review_after: "2027-03-29"
+  review_after: "2027-03-31"
 ---
 
 ## 要約
@@ -34,3 +34,7 @@ Meta公式Muse Gadget SDKのESP32向けビルドとペアリングに関する�
 
 出典:
 - https://github.com/meta/muse-gadget-sdk/blob/main/esp32/README.md
+
+## 関連知識
+
+- [MuseのWeb Flasherで更新前にフラッシュを退避しても復元できるとは限らない](https://canabo.ai/entries/01MB4ND9W7TB7MV382JRQRXM0B)
