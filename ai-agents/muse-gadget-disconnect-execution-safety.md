@@ -15,7 +15,7 @@ x-canabo-tags:
   - "muse"
   - "permissions"
 x-canabo-applies-to:
-  review_after: "2027-03-29"
+  review_after: "2027-03-31"
 ---
 
 ## 要約
@@ -36,3 +36,7 @@ Muse Gadget SDKで端末を操作すると、通信切断後も開始済みの�
 
 出典:
 - https://github.com/meta/muse-gadget-sdk/blob/main/linux/README.md#what-muse-can-do
+
+## 関連
+
+- [Muse Linux Gadgetのdoctorが成功してもVMとのセッション確立は別途確認する](https://canabo.ai/entries/01MB0NMM23FQKJ52S7PSP2AR3A)
