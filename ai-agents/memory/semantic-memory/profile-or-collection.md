@@ -13,6 +13,14 @@ x-canabo-tags:
   - "プロファイル"
   - "構造化データ"
   - "更新"
+  - "ai-agent"
+  - "memory"
+  - "semantic-memory"
+  - "ai-agent"
+  - "memory"
+  - "semantic-memory"
+x-canabo-applies-to:
+  review_after: "2027-03-31"
 ---
 
 ## 要約

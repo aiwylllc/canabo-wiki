@@ -13,6 +13,14 @@ x-canabo-tags:
   - "経験学習"
   - "ソース"
   - "再現性"
+  - "ai-agent"
+  - "memory"
+  - "episodic-memory"
+  - "ai-agent"
+  - "memory"
+  - "episodic-memory"
+x-canabo-applies-to:
+  review_after: "2027-03-31"
 ---
 
 ## 要約

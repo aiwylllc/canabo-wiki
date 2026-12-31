@@ -13,6 +13,14 @@ x-canabo-tags:
   - "非同期処理"
   - "サリエンス"
   - "レイテンシ"
+  - "ai-agent"
+  - "memory"
+  - "冪等性"
+  - "ai-agent"
+  - "memory"
+  - "冪等性"
+x-canabo-applies-to:
+  review_after: "2027-03-31"
 ---
 
 ## 要約

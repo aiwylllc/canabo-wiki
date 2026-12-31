@@ -13,6 +13,16 @@ x-canabo-tags:
   - "Letta"
   - "コンテキスト"
   - "検索"
+  - "ai-agent"
+  - "memory"
+  - "context-management"
+  - "トークン予算"
+  - "ai-agent"
+  - "memory"
+  - "context-management"
+  - "トークン予算"
+x-canabo-applies-to:
+  review_after: "2027-03-31"
 ---
 
 ## 要約

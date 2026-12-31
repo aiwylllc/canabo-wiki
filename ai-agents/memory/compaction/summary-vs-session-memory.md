@@ -13,6 +13,14 @@ x-canabo-tags:
   - "Agents SDK"
   - "会話履歴"
   - "長期記憶"
+  - "ai-agent"
+  - "memory"
+  - "context-management"
+  - "ai-agent"
+  - "memory"
+  - "context-management"
+x-canabo-applies-to:
+  review_after: "2027-03-31"
 ---
 
 ## 要約

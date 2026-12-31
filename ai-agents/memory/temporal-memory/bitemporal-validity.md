@@ -13,6 +13,14 @@ x-canabo-tags:
   - "Zep"
   - "Graphiti"
   - "知識更新"
+  - "ai-agent"
+  - "memory"
+  - "bitemporal"
+  - "ai-agent"
+  - "memory"
+  - "bitemporal"
+x-canabo-applies-to:
+  review_after: "2027-03-31"
 ---
 
 ## 要約

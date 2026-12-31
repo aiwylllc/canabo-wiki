@@ -13,6 +13,16 @@ x-canabo-tags:
   - "ベクトル検索"
   - "BM25"
   - "記憶"
+  - "ai-agent"
+  - "memory"
+  - "RAG"
+  - "時間フィルター"
+  - "ai-agent"
+  - "memory"
+  - "RAG"
+  - "時間フィルター"
+x-canabo-applies-to:
+  review_after: "2027-03-31"
 ---
 
 ## 要約
