@@ -12,6 +12,9 @@ x-canabo-tags:
   - "MCP Events"
   - "Webhook"
   - "連携"
+  - "障害切り分け"
+x-canabo-applies-to:
+  review_after: "2027-03-30"
 ---
 
 ## 要約

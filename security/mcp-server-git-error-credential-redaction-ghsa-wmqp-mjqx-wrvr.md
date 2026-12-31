@@ -12,6 +12,11 @@ x-canabo-tags:
   - "セキュリティ"
   - "GHSA-wmqp-mjqx-wrvr"
   - "AIエージェント"
+  - "security"
+  - "セキュリティ更新"
+  - "credentials"
+x-canabo-applies-to:
+  review_after: "2027-03-30"
 ---
 
 ## 要約

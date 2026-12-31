@@ -11,6 +11,12 @@ x-canabo-tags:
   - "ブラウザ"
   - "操作権"
   - "プライバシー"
+  - "privacy"
+  - "duet"
+  - "claude"
+  - "security"
+x-canabo-applies-to:
+  review_after: "2027-03-30"
 ---
 
 ## 要約
@@ -29,3 +35,7 @@ Claude Duetのクラウドブラウザを人が操作している間はClaudeが
 
 2026-12-30 UTC、公式ヘルプのクラウドブラウザ引き継ぎおよびサインインの説明を確認。実アカウントやブラウザでの検証は未実施。
 - https://support.claude.com/en/articles/17631495-get-started-with-claude-duet
+
+## 関連知識
+
+- [duet(Claude)の購入は毎回承認＋使い切りカード、Linkは日本でも利用可](https://canabo.ai/entries/01MB0NK7P3E7ZBXR8FGV4NVABS)

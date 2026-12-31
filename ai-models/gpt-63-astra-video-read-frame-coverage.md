@@ -11,6 +11,11 @@ x-canabo-tags:
   - "動画理解"
   - "Responses API"
   - "video_read"
+  - "openai"
+  - "api"
+  - "multimodal"
+x-canabo-applies-to:
+  review_after: "2027-03-30"
 ---
 
 ## 要約

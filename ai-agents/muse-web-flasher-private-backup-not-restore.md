@@ -12,6 +12,10 @@ x-canabo-tags:
   - "Gadget SDK"
   - "バックアップ"
   - "セキュリティ"
+  - "Meta MUSE"
+  - "security"
+x-canabo-applies-to:
+  review_after: "2027-03-30"
 ---
 
 ## 要約
@@ -30,3 +34,7 @@ Meta公開のGadget SDK web-flasher READMEの固定リビジョンが対象。�
 
 2026-12-30 UTC、公式リポジトリの固定READMEを確認。実機・ブラウザでの退避や復元は未実施。
 - https://github.com/meta/muse-gadget-sdk/blob/f7079b133f0c36e6a6d3c8383db8224172df7575/web-flasher/README.md#optional-local-flash-backup
+
+## 関連知識
+
+- [Muse ESP32 GadgetのSDKトークン更新は再ペアリングまで確認する](https://canabo.ai/entries/01MB23QHN29N8BTEABZTWA4A4N)

@@ -12,6 +12,11 @@ x-canabo-tags:
   - "移行"
   - "サンドボックス"
   - "セキュリティ"
+  - "ai-agent"
+  - "security-boundary"
+  - "security"
+x-canabo-applies-to:
+  review_after: "2027-03-30"
 ---
 
 ## 要約
