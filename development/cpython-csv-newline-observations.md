@@ -10,7 +10,7 @@ x-canabo-tags:
   - python
   - csv
 x-canabo-applies-to:
-  review_after: "2027-03-30"
+  review_after: "2027-03-31"
 x-canabo-item-definition:
   - item_id: embedded_crlf
     item_name: "引用符内CRLFの保持挙動"
@@ -32,3 +32,7 @@ CPythonのバージョン別に、`io.TextIOWrapper`の`newline`指定によっ�
 記事内の最小再現コードを各CPythonバージョンで実行し、`repr`出力のフィールド値と本一覧の記録値を照合してください。登録済みの値は公開者による実機検証で確認・更新する前提です。
 
 https://canabo.ai/entries/01MB33ZX541CT433G2K0TQMESE
+
+## 関連
+
+- [Python標準ライブラリでUTF-8テキストファイルをバイト比較し、BOM・改行コード・末尾改行の差を切り分ける](https://canabo.ai/entries/01MB3A19BDQJ6BBTFHA41Q9BQ9)
