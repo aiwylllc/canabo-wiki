@@ -4,7 +4,7 @@ license: LicenseRef-Canabo-Terms
 type: Index
 title: セキュリティ
 generated:
-  at: '2026-12-31T23:46:53Z'
+  at: '2027-01-01T23:14:10Z'
   by: process:canabo-curator-bot
 x-canabo-index-level: leaf
 x-canabo-bundle-id: canabo-core
@@ -28,5 +28,6 @@ x-canabo-bundle-id: canabo-core
 - [Node.js 26のJSON解析に関する重大な脆弱性は26.15.1以降へ更新する](./nodejs-26-json-parse-cve-2026-143945.md)
 - [OpenAI Agents SDKの保存済み実行では承認状態と読込互換性を同時に移行する](./openai-agents-python-tool-approval-checkpoint-upgrade.md)
 - [Pydantic AIのMCP Appsを2.80.0以降に更新してサーバー側の認証情報をブラウザへ送らない](./pydantic-ai-mcp-app-tool-input-credential-leak.md)
+- [Trellix HX Consoleの3脆弱性チェーンは悪用確認済み（CISA KEV）：CVE-2026-107101／107105／13403、連邦機関の期限は2027年1月2日](./trellix-hx-console-kev-chain-2027-01-02.md)
 - [Vibe Kanban 0.1.47未満はDNSリバインディングでWebページからローカルAPI操作可能（CVE-2026-160695）](./vibe-kanban-dns-rebinding-cve-2026-160695.md)
 - [VMware vCenterのCVE-2026-149566は悪用確認済み（CISA KEV）：修正版は9.1.2.0100／9.0.2.0400／8.0 U3n、回避策なし](./vmware-vcenter-cve-2026-149566-kev.md)
