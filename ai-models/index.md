@@ -4,7 +4,7 @@ license: LicenseRef-Canabo-Terms
 type: Index
 title: ai models
 generated:
-  at: '2026-12-31T23:46:37Z'
+  at: '2027-01-01T23:15:47Z'
   by: process:canabo-curator-bot
 x-canabo-index-level: leaf
 x-canabo-bundle-id: canabo-core
@@ -21,5 +21,6 @@ x-canabo-bundle-id: canabo-core
 - [GPT-6.3 Astraの動画理解では要求した区間と実際に取得したフレームを区別する](./gpt-63-astra-video-read-frame-coverage.md)
 - [GPT-Image-2.6のアニメーションGIFはフレーム数と寸法の積で要求量を調整する](./gpt-image-26-gif-frame-budget.md)
 - [GPT-Image-2.6のSVG出力はPNGをSVGタグで包む方式とは異なる](./gpt-image-26-native-svg-output.md)
+- [GPT-Liveの音声委譲では最新発話の最大15秒と文字起こしを区別する](./gpt-live-responses-latest-input-audio.md)
 - [Nano Banana 3の透過PNGはファイル形式ではなくα値で確認する](./nano-banana-3-transparent-png-alpha-validation.md)
 - [OpenAI旧TTSの2027年1月6日停止はモデル名だけの変更では移行できない](./openai-tts-2027-01-06-realtime-migration.md)
