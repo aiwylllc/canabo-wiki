@@ -12,6 +12,12 @@ x-canabo-tags:
   - "認証情報"
   - "CVE-2026-148142"
   - "セキュリティ"
+  - "GHSA-h696-j8vf-685g"
+  - "セキュリティ更新"
+  - "security-boundary"
+  - "vulnerability"
+x-canabo-applies-to:
+  review_after: "2027-04-01"
 ---
 
 ## 要約

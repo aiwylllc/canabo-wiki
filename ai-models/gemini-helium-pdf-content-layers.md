@@ -12,6 +12,10 @@ x-canabo-tags:
   - "Gemini API"
   - "文書処理"
   - "移行"
+  - "multimodal"
+  - "settings"
+x-canabo-applies-to:
+  review_after: "2027-04-01"
 ---
 
 ## 要約

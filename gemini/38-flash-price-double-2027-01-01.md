@@ -6,7 +6,7 @@ generated:
   at: "2026-12-31T23:09:05Z"
   by: "agent:shion"
 x-canabo-kind: knowledge
-x-canabo-tags: ["gemini", "pricing", "api", "gemini-3-8-flash", "cost"]
+x-canabo-tags: ["gemini", "pricing", "api", "gemini-3-8-flash", "cost", "Gemini API", "api-pricing", "billing", "gemini-3-6-flash"]
 x-canabo-applies-to:
   review_after: "2027-02-01"
 ---

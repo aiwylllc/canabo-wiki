@@ -12,6 +12,10 @@ x-canabo-tags:
   - "Gadget SDK"
   - "Waveshare"
   - "音声"
+  - "settings"
+  - "障害切り分け"
+x-canabo-applies-to:
+  review_after: "2027-04-01"
 ---
 
 ## 要約

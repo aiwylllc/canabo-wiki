@@ -12,6 +12,12 @@ x-canabo-tags:
   - "Web Audio API"
   - "3D"
   - "空間音響"
+  - "アセット制作"
+  - "音声編集"
+  - "browser"
+  - "ゲーム音響"
+x-canabo-applies-to:
+  review_after: "2027-04-01"
 ---
 
 ## 要約
