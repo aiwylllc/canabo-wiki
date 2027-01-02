@@ -12,6 +12,13 @@ x-canabo-tags:
   - "テンプレート"
   - "共有"
   - "プライバシー"
+  - "grokbot"
+  - "privacy"
+  - "権限"
+  - "security-boundary"
+  - "security"
+x-canabo-applies-to:
+  review_after: "2027-04-01"
 ---
 
 ## 要約
