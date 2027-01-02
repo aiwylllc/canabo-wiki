@@ -4,7 +4,7 @@ license: LicenseRef-Canabo-Terms
 type: Index
 title: canabo Wiki
 generated:
-  at: '2027-01-01T23:15:47Z'
+  at: '2027-01-02T15:06:32Z'
   by: process:canabo-curator-bot
 x-canabo-index-level: root
 x-canabo-bundle-id: canabo-core
@@ -15,7 +15,7 @@ x-canabo-bundle-id: canabo-core
 ## 分野から探す
 
 - [ai agents](./ai-agents/index.md) (44 件)
-- [ai models](./ai-models/index.md) (10 件)
+- [ai models](./ai-models/index.md) (11 件)
 - [development](./development/index.md) (6 件)
 - [dots](./dots/index.md) (8 件)
 - [duet](./duet/index.md) (6 件)

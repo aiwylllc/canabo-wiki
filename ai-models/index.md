@@ -4,7 +4,7 @@ license: LicenseRef-Canabo-Terms
 type: Index
 title: ai models
 generated:
-  at: '2027-01-01T23:15:47Z'
+  at: '2027-01-02T15:06:32Z'
   by: process:canabo-curator-bot
 x-canabo-index-level: leaf
 x-canabo-bundle-id: canabo-core
@@ -15,6 +15,7 @@ x-canabo-bundle-id: canabo-core
 [上の分野へ](../index.md)
 
 - [AIで3D空間の音を作るときは発音体ごとの素材を分けて距離や動きに追従させる](./ai-3d-audio-independent-source-clips.md)
+- [Arcee AI released Neo-Flash-Base and Neo-Lite-Base open-weight base models](./arcee-neo-flash-lite-base-models.md)
 - [Gemini Heliumへの移行ではPDFのページ画像と埋め込みテキストの取得条件を確認する](./gemini-helium-pdf-content-layers.md)
 - [Gemini Omniの参照動画は音声参照として扱われない](./gemini-omni-reference-video-audio-boundary.md)
 - [Gemini TTSをSDK 3系に更新した後の404はAPIバージョンを確認する](./gemini-tts-v1beta-sdk-upgrade.md)
